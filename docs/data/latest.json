@@ -1,10 +1,10 @@
 {
   "_meta": {
     "schema_version": "2.0",
-    "generated_at": "2026-11-28T08:15:55.384125+00:00"
+    "generated_at": "2026-11-29T07:49:08.851464+00:00"
   },
-  "date": "2026-11-28",
-  "date_display": "Saturday, 28 November 2026 (01:45 PM IST)",
+  "date": "2026-11-29",
+  "date_display": "Sunday, 29 November 2026 (01:18 PM IST)",
   "executive_summary": [
     "Top AI labs and open-source ecosystems shipped new models and tools over the last 48 hours.",
     "Research advancements in multimodal architectures and latency optimization continue to accelerate.",
@@ -13,26 +13,26 @@
   "sections": {
     "🚀 Big Launches": [
       {
-        "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-        "link": "https://huggingface.co/blog/video-trainium3",
-        "summary": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-        "why_it_matters": "Key development from Hugging Face Blog.",
+        "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+        "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+        "why_it_matters": "Key development from TechCrunch AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
-        "source": "Hugging Face Blog",
-        "trust": "🟢 Official",
-        "date": "2026-11-28"
+        "source": "TechCrunch AI",
+        "trust": "🟡 News",
+        "date": "2026-11-29"
       },
       {
-        "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-        "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-        "summary": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-        "why_it_matters": "Key development from Hugging Face Blog.",
+        "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+        "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+        "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+        "why_it_matters": "Key development from TechCrunch AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
-        "source": "Hugging Face Blog",
-        "trust": "🟢 Official",
-        "date": "2026-11-28"
+        "source": "TechCrunch AI",
+        "trust": "🟡 News",
+        "date": "2026-11-29"
       }
     ],
     "🛠️ Builder's Toolbox": [],
@@ -46,7 +46,7 @@
         "tag": "AI",
         "source": "HF Trending Models",
         "trust": "🟡 News",
-        "date": "2026-11-28"
+        "date": "2026-11-29"
       },
       {
         "title": "microsoft/Phi-4-mini-instruct",
@@ -57,39 +57,39 @@
         "tag": "AI",
         "source": "HF Trending Models",
         "trust": "🟡 News",
-        "date": "2026-11-28"
+        "date": "2026-11-29"
       }
     ],
     "⚖️ Responsible AI": [
       {
-        "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
-        "link": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-        "summary": "Article URL: https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai Comments URL: https://news.ycombinator.com/item?id=50673521 Points: 152 # Comments: 115",
+        "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
+        "link": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
+        "summary": "Article URL: https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/ Comments URL: https://news.ycombinator.com/item?id=50681538 Points: 65 # Comments: 15",
         "why_it_matters": "Key development from Hacker News AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
         "source": "Hacker News AI",
         "trust": "🟡 Community",
-        "date": "2026-11-28"
+        "date": "2026-11-29"
       },
       {
-        "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
-        "link": "https://github.com/skeeto/prospero",
-        "summary": "Article URL: https://github.com/skeeto/prospero Comments URL: https://news.ycombinator.com/item?id=50671275 Points: 55 # Comments: 17",
+        "title": "If AI takes every job who will buy things?",
+        "link": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+        "summary": "Article URL: https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things Comments URL: https://news.ycombinator.com/item?id=50679023 Points: 59 # Comments: 167",
         "why_it_matters": "Key development from Hacker News AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
         "source": "Hacker News AI",
         "trust": "🟡 Community",
-        "date": "2026-11-28"
+        "date": "2026-11-29"
       }
     ],
     "🔮 On the Horizon": []
   },
   "tool_of_day": {
-    "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-    "link": "https://huggingface.co/blog/video-trainium3",
-    "summary": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
     "pricing": "100% Free / Open Source",
     "use_case": "Developer productivity & AI prototyping"
   },
