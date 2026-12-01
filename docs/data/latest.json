@@ -1,10 +1,10 @@
 {
   "_meta": {
     "schema_version": "2.0",
-    "generated_at": "2026-11-30T08:50:28.621122+00:00"
+    "generated_at": "2026-12-01T16:24:54.096823+00:00"
   },
-  "date": "2026-11-30",
-  "date_display": "Monday, 30 November 2026 (02:19 PM IST)",
+  "date": "2026-12-01",
+  "date_display": "Tuesday, 01 December 2026 (09:54 PM IST)",
   "executive_summary": [
     "Top AI labs and open-source ecosystems shipped new models and tools over the last 48 hours.",
     "Research advancements in multimodal architectures and latency optimization continue to accelerate.",
@@ -13,29 +13,52 @@
   "sections": {
     "🚀 Big Launches": [
       {
-        "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-        "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-        "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
-        "why_it_matters": "Key development from TechCrunch AI.",
+        "title": "Netomi unlocks the agentic web for the enterprise",
+        "link": "https://openai.com/business/customer-stories/netomi-2026",
+        "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+        "why_it_matters": "Key development from OpenAI Blog.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
-        "source": "TechCrunch AI",
-        "trust": "🟡 News",
-        "date": "2026-11-30"
+        "source": "OpenAI Blog",
+        "trust": "🟢 Official",
+        "date": "2026-12-01"
       },
       {
-        "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-        "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-        "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
-        "why_it_matters": "Key development from TechCrunch AI.",
+        "title": "People must remain in control of the future",
+        "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+        "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+        "why_it_matters": "Key development from OpenAI Blog.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
-        "source": "TechCrunch AI",
-        "trust": "🟡 News",
-        "date": "2026-11-30"
+        "source": "OpenAI Blog",
+        "trust": "🟢 Official",
+        "date": "2026-12-01"
       }
     ],
-    "🛠️ Builder's Toolbox": [],
+    "🛠️ Builder's Toolbox": [
+      {
+        "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+        "link": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+        "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
+        "why_it_matters": "Key development from GitHub AI & ML Blog.",
+        "takeaway": "Architecture & industry alignment.",
+        "tag": "AI",
+        "source": "GitHub AI & ML Blog",
+        "trust": "🟢 Official",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
+        "link": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+        "summary": "Starting February 1, 2027, GitHub will reject OAuth authorization requests that use a redirect URI containing a URL fragment. If your app’s callback URL includes a fragment, remove it now… The post Deprecating redirect URI fragments for OAuth and GitHub Apps appeared first on The GitHub Blog .",
+        "why_it_matters": "Key development from GitHub Changelog.",
+        "takeaway": "Architecture & industry alignment.",
+        "tag": "AI",
+        "source": "GitHub Changelog",
+        "trust": "🟢 Official",
+        "date": "2026-12-01"
+      }
+    ],
     "🎯 Interview Edge": [
       {
         "title": "Wan-AI/Wan2.1-T2V-1.3B",
@@ -46,7 +69,7 @@
         "tag": "AI",
         "source": "HF Trending Models",
         "trust": "🟡 News",
-        "date": "2026-11-30"
+        "date": "2026-12-01"
       },
       {
         "title": "microsoft/Phi-4-mini-instruct",
@@ -57,39 +80,62 @@
         "tag": "AI",
         "source": "HF Trending Models",
         "trust": "🟡 News",
-        "date": "2026-11-30"
+        "date": "2026-12-01"
       }
     ],
     "⚖️ Responsible AI": [
       {
-        "title": "Crowdsourcing AI Agents to Solve P Equals NP",
-        "link": "https://pequalnp.com/pnp",
-        "summary": "Article URL: https://pequalnp.com/pnp Comments URL: https://news.ycombinator.com/item?id=50687817 Points: 94 # Comments: 87",
-        "why_it_matters": "Key development from Hacker News AI.",
+        "title": "Mistral AI Releases Mistral Multimodal Embed, a 1.2B Open Embedder",
+        "link": "https://www.marktechpost.com/2026/12/01/mistral-ai-releases-mistral-multimodal-embed-clipstral/",
+        "summary": "Mistral AI released Mistral Multimodal Embed (Clipstral), a 1.24B open-weight model that maps images, videos and multilingual text into one 1,024-dimension space. It leads open models up to 4B on image and video retrieval. The post Mistral AI Releases Mistral Multimodal Embed, a 1.2B Open Embedder appeared first on MarkTechPost .",
+        "why_it_matters": "Key development from MarkTechPost AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
-        "source": "Hacker News AI",
-        "trust": "🟡 Community",
-        "date": "2026-11-30"
+        "source": "MarkTechPost AI",
+        "trust": "🟡 News",
+        "date": "2026-12-01"
       },
       {
-        "title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
-        "link": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
-        "summary": "Article URL: https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/ Comments URL: https://news.ycombinator.com/item?id=50681538 Points: 75 # Comments: 18",
-        "why_it_matters": "Key development from Hacker News AI.",
+        "title": "DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway",
+        "link": "https://www.marktechpost.com/2026/11/30/doordash-decoupled-search-grounding-mcp-gateway/",
+        "summary": "DoorDash Decoupled Search Grounding moves web search out of the model API and behind a shared MCP gateway. In production, it matched native search accuracy while cutting search cost from $7.90 to $0.110 per 1,000 queries. The post DoorDash AI Team Cuts LLM Search Costs 98% With an MCP Search Gateway appeared first on MarkTechPost .",
+        "why_it_matters": "Key development from MarkTechPost AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
-        "source": "Hacker News AI",
-        "trust": "🟡 Community",
-        "date": "2026-11-30"
+        "source": "MarkTechPost AI",
+        "trust": "🟡 News",
+        "date": "2026-12-01"
       }
     ],
-    "🔮 On the Horizon": []
+    "🔮 On the Horizon": [
+      {
+        "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+        "link": "https://arxiv.org/abs/2611.35062",
+        "summary": "arXiv:2611.35062v1 Announce Type: new Abstract: We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requires preserving the social causes and consequences that connect events, relationships, and user actions over time. We present Zoooo-WM, a step toward this vision…",
+        "why_it_matters": "Key development from arXiv cs.AI.",
+        "takeaway": "Architecture & industry alignment.",
+        "tag": "AI",
+        "source": "arXiv cs.AI",
+        "trust": "🔵 Academic",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
+        "link": "https://arxiv.org/abs/2611.35069",
+        "summary": "arXiv:2611.35069v1 Announce Type: new Abstract: CuDPlan was an early GPU planner for cost-optimal classical planning. It combined a compact postfix representation of grounded actions with batched state expansion on the graphics card and hash-based duplicate detection on the CPU. After a long period in which the code no longer compiled on current hardware, we revived it and extended it with…",
+        "why_it_matters": "Key development from arXiv cs.AI.",
+        "takeaway": "Architecture & industry alignment.",
+        "tag": "AI",
+        "source": "arXiv cs.AI",
+        "trust": "🔵 Academic",
+        "date": "2026-12-01"
+      }
+    ]
   },
   "tool_of_day": {
-    "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-    "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-    "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+    "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+    "link": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+    "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
     "pricing": "100% Free / Open Source",
     "use_case": "Developer productivity & AI prototyping"
   },
