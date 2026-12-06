@@ -1,10 +1,10 @@
 {
   "_meta": {
     "schema_version": "2.0",
-    "generated_at": "2026-12-05T08:13:21.613281+00:00"
+    "generated_at": "2026-12-06T07:58:37.779912+00:00"
   },
-  "date": "2026-12-05",
-  "date_display": "Saturday, 05 December 2026 (01:42 PM IST)",
+  "date": "2026-12-06",
+  "date_display": "Sunday, 06 December 2026 (01:27 PM IST)",
   "executive_summary": [
     "Top AI labs and open-source ecosystems shipped new models and tools over the last 48 hours.",
     "Research advancements in multimodal architectures and latency optimization continue to accelerate.",
@@ -12,6 +12,17 @@
   ],
   "sections": {
     "🚀 Big Launches": [
+      {
+        "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+        "why_it_matters": "Key development from OpenAI Blog.",
+        "takeaway": "Architecture & industry alignment.",
+        "tag": "AI",
+        "source": "OpenAI Blog",
+        "trust": "🟢 Official",
+        "date": "2026-12-06"
+      },
       {
         "title": "Expanding AI access for California’s public servants",
         "link": "https://openai.com/index/expanding-ai-access-california-government",
@@ -21,18 +32,7 @@
         "tag": "AI",
         "source": "OpenAI Blog",
         "trust": "🟢 Official",
-        "date": "2026-12-05"
-      },
-      {
-        "title": "Sierra completes 3 months of work in 2 days with Codex",
-        "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-        "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-        "why_it_matters": "Key development from OpenAI Blog.",
-        "takeaway": "Architecture & industry alignment.",
-        "tag": "AI",
-        "source": "OpenAI Blog",
-        "trust": "🟢 Official",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
       }
     ],
     "🛠️ Builder's Toolbox": [
@@ -45,7 +45,7 @@
         "tag": "AI",
         "source": "GitHub Changelog",
         "trust": "🟢 Official",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
       },
       {
         "title": "New GitHub Apps and OAuth apps require expiring user tokens",
@@ -56,7 +56,7 @@
         "tag": "AI",
         "source": "GitHub Changelog",
         "trust": "🟢 Official",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
       }
     ],
     "🎯 Interview Edge": [
@@ -69,7 +69,7 @@
         "tag": "AI",
         "source": "HF Trending Models",
         "trust": "🟡 News",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
       },
       {
         "title": "microsoft/Phi-4-mini-instruct",
@@ -80,31 +80,31 @@
         "tag": "AI",
         "source": "HF Trending Models",
         "trust": "🟡 News",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
       }
     ],
     "⚖️ Responsible AI": [
       {
-        "title": "C64 3D first person game written in assembly by an LLM",
-        "link": "https://github.com/needlestack/lest-c64",
-        "summary": "Article URL: https://github.com/needlestack/lest-c64 Comments URL: https://news.ycombinator.com/item?id=50765708 Points: 117 # Comments: 45",
+        "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+        "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+        "summary": "Article URL: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key Comments URL: https://news.ycombinator.com/item?id=50780294 Points: 58 # Comments: 4",
         "why_it_matters": "Key development from Hacker News AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
         "source": "Hacker News AI",
         "trust": "🟡 Community",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
       },
       {
-        "title": "Who is accountable for the acts of AI systems?",
-        "link": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
-        "summary": "Article URL: https://www.harvardmagazine.com/ai/ai-legal-responsibility Comments URL: https://news.ycombinator.com/item?id=50765531 Points: 51 # Comments: 66",
+        "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+        "link": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+        "summary": "Article URL: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/ Comments URL: https://news.ycombinator.com/item?id=50777949 Points: 179 # Comments: 70",
         "why_it_matters": "Key development from Hacker News AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
         "source": "Hacker News AI",
         "trust": "🟡 Community",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
       }
     ],
     "🔮 On the Horizon": [
@@ -117,18 +117,7 @@
         "tag": "AI",
         "source": "Google Research Blog",
         "trust": "🟢 Official",
-        "date": "2026-12-05"
-      },
-      {
-        "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
-        "link": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
-        "summary": "Generative AI",
-        "why_it_matters": "Key development from Google Research Blog.",
-        "takeaway": "Architecture & industry alignment.",
-        "tag": "AI",
-        "source": "Google Research Blog",
-        "trust": "🟢 Official",
-        "date": "2026-12-05"
+        "date": "2026-12-06"
       }
     ]
   },
