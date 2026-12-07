@@ -1,10 +1,10 @@
 {
   "_meta": {
     "schema_version": "2.0",
-    "generated_at": "2026-12-06T07:58:37.779912+00:00"
+    "generated_at": "2026-12-07T08:45:38.160403+00:00"
   },
-  "date": "2026-12-06",
-  "date_display": "Sunday, 06 December 2026 (01:27 PM IST)",
+  "date": "2026-12-07",
+  "date_display": "Monday, 07 December 2026 (02:14 PM IST)",
   "executive_summary": [
     "Top AI labs and open-source ecosystems shipped new models and tools over the last 48 hours.",
     "Research advancements in multimodal architectures and latency optimization continue to accelerate.",
@@ -21,44 +21,21 @@
         "tag": "AI",
         "source": "OpenAI Blog",
         "trust": "🟢 Official",
-        "date": "2026-12-06"
+        "date": "2026-12-07"
       },
       {
-        "title": "Expanding AI access for California’s public servants",
-        "link": "https://openai.com/index/expanding-ai-access-california-government",
-        "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-        "why_it_matters": "Key development from OpenAI Blog.",
+        "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+        "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+        "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+        "why_it_matters": "Key development from TechCrunch AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
-        "source": "OpenAI Blog",
-        "trust": "🟢 Official",
-        "date": "2026-12-06"
+        "source": "TechCrunch AI",
+        "trust": "🟡 News",
+        "date": "2026-12-07"
       }
     ],
-    "🛠️ Builder's Toolbox": [
-      {
-        "title": "Billing contact email verification is now available",
-        "link": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification/",
-        "summary": "Billing email verification is now available as an additional guardrail for organizations and enterprise accounts. It helps confirm access to billing contact email addresses and gives admins visibilit… The post Billing contact email verification is now available appeared first on The GitHub Blog .",
-        "why_it_matters": "Key development from GitHub Changelog.",
-        "takeaway": "Architecture & industry alignment.",
-        "tag": "AI",
-        "source": "GitHub Changelog",
-        "trust": "🟢 Official",
-        "date": "2026-12-06"
-      },
-      {
-        "title": "New GitHub Apps and OAuth apps require expiring user tokens",
-        "link": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/",
-        "summary": "Starting January 5, 2027, newly registered GitHub Apps and OAuth apps support only expiring user access tokens. Tokens issued before then aren't affected. The post New GitHub Apps and OAuth apps require expiring user tokens appeared first on The GitHub Blog .",
-        "why_it_matters": "Key development from GitHub Changelog.",
-        "takeaway": "Architecture & industry alignment.",
-        "tag": "AI",
-        "source": "GitHub Changelog",
-        "trust": "🟢 Official",
-        "date": "2026-12-06"
-      }
-    ],
+    "🛠️ Builder's Toolbox": [],
     "🎯 Interview Edge": [
       {
         "title": "Wan-AI/Wan2.1-T2V-1.3B",
@@ -69,7 +46,7 @@
         "tag": "AI",
         "source": "HF Trending Models",
         "trust": "🟡 News",
-        "date": "2026-12-06"
+        "date": "2026-12-07"
       },
       {
         "title": "microsoft/Phi-4-mini-instruct",
@@ -80,51 +57,39 @@
         "tag": "AI",
         "source": "HF Trending Models",
         "trust": "🟡 News",
-        "date": "2026-12-06"
+        "date": "2026-12-07"
       }
     ],
     "⚖️ Responsible AI": [
       {
-        "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-        "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-        "summary": "Article URL: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key Comments URL: https://news.ycombinator.com/item?id=50780294 Points: 58 # Comments: 4",
+        "title": "StudyBolt – Every AI study tool combined into one platform",
+        "link": "https://studybolt.ai/",
+        "summary": "Article URL: https://studybolt.ai/ Comments URL: https://news.ycombinator.com/item?id=50787683 Points: 102 # Comments: 0",
         "why_it_matters": "Key development from Hacker News AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
         "source": "Hacker News AI",
         "trust": "🟡 Community",
-        "date": "2026-12-06"
+        "date": "2026-12-07"
       },
       {
-        "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-        "link": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-        "summary": "Article URL: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/ Comments URL: https://news.ycombinator.com/item?id=50777949 Points: 179 # Comments: 70",
+        "title": "NSA weighing restrictions on AI-powered cryptography work",
+        "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+        "summary": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 299 # Comments: 295",
         "why_it_matters": "Key development from Hacker News AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
         "source": "Hacker News AI",
         "trust": "🟡 Community",
-        "date": "2026-12-06"
+        "date": "2026-12-07"
       }
     ],
-    "🔮 On the Horizon": [
-      {
-        "title": "Commitment tuning: Training reasoning models without annotated rationales",
-        "link": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
-        "summary": "General Science",
-        "why_it_matters": "Key development from Google Research Blog.",
-        "takeaway": "Architecture & industry alignment.",
-        "tag": "AI",
-        "source": "Google Research Blog",
-        "trust": "🟢 Official",
-        "date": "2026-12-06"
-      }
-    ]
+    "🔮 On the Horizon": []
   },
   "tool_of_day": {
-    "title": "Billing contact email verification is now available",
-    "link": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification/",
-    "summary": "Billing email verification is now available as an additional guardrail for organizations and enterprise accounts. It helps confirm access to billing contact email addresses and gives admins visibilit… The post Billing contact email verification is now available appeared first on The GitHub Blog .",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
     "pricing": "100% Free / Open Source",
     "use_case": "Developer productivity & AI prototyping"
   },
