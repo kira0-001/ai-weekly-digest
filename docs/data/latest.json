@@ -1,10 +1,10 @@
 {
   "_meta": {
     "schema_version": "2.0",
-    "generated_at": "2026-12-07T08:45:38.160403+00:00"
+    "generated_at": "2026-12-08T11:07:12.184868+00:00"
   },
-  "date": "2026-12-07",
-  "date_display": "Monday, 07 December 2026 (02:14 PM IST)",
+  "date": "2026-12-08",
+  "date_display": "Tuesday, 08 December 2026 (04:36 PM IST)",
   "executive_summary": [
     "Top AI labs and open-source ecosystems shipped new models and tools over the last 48 hours.",
     "Research advancements in multimodal architectures and latency optimization continue to accelerate.",
@@ -13,29 +13,41 @@
   "sections": {
     "🚀 Big Launches": [
       {
-        "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-        "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-        "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-        "why_it_matters": "Key development from OpenAI Blog.",
+        "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+        "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+        "summary": "Abstract intersecting boxes",
+        "why_it_matters": "Key development from Google AI Blog.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
-        "source": "OpenAI Blog",
+        "source": "Google AI Blog",
         "trust": "🟢 Official",
-        "date": "2026-12-07"
+        "date": "2026-12-08"
       },
       {
-        "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-        "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-        "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
-        "why_it_matters": "Key development from TechCrunch AI.",
+        "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+        "link": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+        "summary": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and logs, without writing Kubernetes manifests or running kubectl commands.",
+        "why_it_matters": "Key development from AWS ML Blog.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
-        "source": "TechCrunch AI",
-        "trust": "🟡 News",
-        "date": "2026-12-07"
+        "source": "AWS ML Blog",
+        "trust": "🟢 Official",
+        "date": "2026-12-08"
       }
     ],
-    "🛠️ Builder's Toolbox": [],
+    "🛠️ Builder's Toolbox": [
+      {
+        "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+        "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+        "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog .",
+        "why_it_matters": "Key development from GitHub AI & ML Blog.",
+        "takeaway": "Architecture & industry alignment.",
+        "tag": "AI",
+        "source": "GitHub AI & ML Blog",
+        "trust": "🟢 Official",
+        "date": "2026-12-08"
+      }
+    ],
     "🎯 Interview Edge": [
       {
         "title": "Wan-AI/Wan2.1-T2V-1.3B",
@@ -46,7 +58,7 @@
         "tag": "AI",
         "source": "HF Trending Models",
         "trust": "🟡 News",
-        "date": "2026-12-07"
+        "date": "2026-12-08"
       },
       {
         "title": "microsoft/Phi-4-mini-instruct",
@@ -57,39 +69,39 @@
         "tag": "AI",
         "source": "HF Trending Models",
         "trust": "🟡 News",
-        "date": "2026-12-07"
+        "date": "2026-12-08"
       }
     ],
     "⚖️ Responsible AI": [
       {
-        "title": "StudyBolt – Every AI study tool combined into one platform",
-        "link": "https://studybolt.ai/",
-        "summary": "Article URL: https://studybolt.ai/ Comments URL: https://news.ycombinator.com/item?id=50787683 Points: 102 # Comments: 0",
+        "title": "AI circular financing, mapped: is there an AI bubble?",
+        "link": "https://ai-circular-economy.com/",
+        "summary": "Article URL: https://ai-circular-economy.com/ Comments URL: https://news.ycombinator.com/item?id=50802529 Points: 55 # Comments: 76",
         "why_it_matters": "Key development from Hacker News AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
         "source": "Hacker News AI",
         "trust": "🟡 Community",
-        "date": "2026-12-07"
+        "date": "2026-12-08"
       },
       {
-        "title": "NSA weighing restrictions on AI-powered cryptography work",
-        "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-        "summary": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 299 # Comments: 295",
+        "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+        "link": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+        "summary": "Article URL: https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/ Comments URL: https://news.ycombinator.com/item?id=50798847 Points: 117 # Comments: 77",
         "why_it_matters": "Key development from Hacker News AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
         "source": "Hacker News AI",
         "trust": "🟡 Community",
-        "date": "2026-12-07"
+        "date": "2026-12-08"
       }
     ],
     "🔮 On the Horizon": []
   },
   "tool_of_day": {
-    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-    "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-    "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+    "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+    "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+    "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog .",
     "pricing": "100% Free / Open Source",
     "use_case": "Developer productivity & AI prototyping"
   },
