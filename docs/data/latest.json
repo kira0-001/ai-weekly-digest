@@ -1,10 +1,10 @@
 {
   "_meta": {
     "schema_version": "2.0",
-    "generated_at": "2026-12-08T11:07:12.184868+00:00"
+    "generated_at": "2026-12-09T11:50:14.619641+00:00"
   },
-  "date": "2026-12-08",
-  "date_display": "Tuesday, 08 December 2026 (04:36 PM IST)",
+  "date": "2026-12-09",
+  "date_display": "Wednesday, 09 December 2026 (05:19 PM IST)",
   "executive_summary": [
     "Top AI labs and open-source ecosystems shipped new models and tools over the last 48 hours.",
     "Research advancements in multimodal architectures and latency optimization continue to accelerate.",
@@ -13,29 +13,40 @@
   "sections": {
     "🚀 Big Launches": [
       {
-        "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-        "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-        "summary": "Abstract intersecting boxes",
-        "why_it_matters": "Key development from Google AI Blog.",
+        "title": "Scaling a coordinated response to critical vulnerabilities",
+        "link": "https://openai.com/index/vulnerability-response-with-ai",
+        "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+        "why_it_matters": "Key development from OpenAI Blog.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
-        "source": "Google AI Blog",
+        "source": "OpenAI Blog",
         "trust": "🟢 Official",
-        "date": "2026-12-08"
+        "date": "2026-12-09"
       },
       {
-        "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
-        "link": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
-        "summary": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and logs, without writing Kubernetes manifests or running kubectl commands.",
-        "why_it_matters": "Key development from AWS ML Blog.",
+        "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+        "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+        "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+        "why_it_matters": "Key development from OpenAI Blog.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
-        "source": "AWS ML Blog",
+        "source": "OpenAI Blog",
         "trust": "🟢 Official",
-        "date": "2026-12-08"
+        "date": "2026-12-09"
       }
     ],
     "🛠️ Builder's Toolbox": [
+      {
+        "title": "Secure your repository in two minutes with gh secure",
+        "link": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+        "summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog .",
+        "why_it_matters": "Key development from GitHub AI & ML Blog.",
+        "takeaway": "Architecture & industry alignment.",
+        "tag": "AI",
+        "source": "GitHub AI & ML Blog",
+        "trust": "🟢 Official",
+        "date": "2026-12-09"
+      },
       {
         "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
         "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
@@ -45,7 +56,7 @@
         "tag": "AI",
         "source": "GitHub AI & ML Blog",
         "trust": "🟢 Official",
-        "date": "2026-12-08"
+        "date": "2026-12-09"
       }
     ],
     "🎯 Interview Edge": [
@@ -58,7 +69,7 @@
         "tag": "AI",
         "source": "HF Trending Models",
         "trust": "🟡 News",
-        "date": "2026-12-08"
+        "date": "2026-12-09"
       },
       {
         "title": "microsoft/Phi-4-mini-instruct",
@@ -69,39 +80,62 @@
         "tag": "AI",
         "source": "HF Trending Models",
         "trust": "🟡 News",
-        "date": "2026-12-08"
+        "date": "2026-12-09"
       }
     ],
     "⚖️ Responsible AI": [
       {
-        "title": "AI circular financing, mapped: is there an AI bubble?",
-        "link": "https://ai-circular-economy.com/",
-        "summary": "Article URL: https://ai-circular-economy.com/ Comments URL: https://news.ycombinator.com/item?id=50802529 Points: 55 # Comments: 76",
+        "title": "AI made me quit my developer career",
+        "link": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
+        "summary": "Article URL: https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/ Comments URL: https://news.ycombinator.com/item?id=50816789 Points: 88 # Comments: 106",
         "why_it_matters": "Key development from Hacker News AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
         "source": "Hacker News AI",
         "trust": "🟡 Community",
-        "date": "2026-12-08"
+        "date": "2026-12-09"
       },
       {
-        "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
-        "link": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
-        "summary": "Article URL: https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/ Comments URL: https://news.ycombinator.com/item?id=50798847 Points: 117 # Comments: 77",
+        "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+        "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+        "summary": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 369 # Comments: 149",
         "why_it_matters": "Key development from Hacker News AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
         "source": "Hacker News AI",
         "trust": "🟡 Community",
-        "date": "2026-12-08"
+        "date": "2026-12-09"
       }
     ],
-    "🔮 On the Horizon": []
+    "🔮 On the Horizon": [
+      {
+        "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+        "link": "https://arxiv.org/abs/2612.11759",
+        "summary": "arXiv:2612.11759v1 Announce Type: new Abstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic, patient-centred communi- cation. However, traditional language metrics fail to assess clinical safety, and standard evaluation paradigms struggle with the structural tension between optimizing empathy and maintaining factual accuracy, often leading to ungrounded medical advice, sycophantic compliance, or…",
+        "why_it_matters": "Key development from arXiv cs.AI.",
+        "takeaway": "Architecture & industry alignment.",
+        "tag": "AI",
+        "source": "arXiv cs.AI",
+        "trust": "🔵 Academic",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+        "link": "https://arxiv.org/abs/2612.11765",
+        "summary": "arXiv:2612.11765v1 Announce Type: new Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing in a LibreLane/OpenROAD flow on sky130A. Six runs used three interaction-budget protocols. The study was designed to test whether showing the agent post-route PPA measurements changes its behavior. That treatment was not…",
+        "why_it_matters": "Key development from arXiv cs.AI.",
+        "takeaway": "Architecture & industry alignment.",
+        "tag": "AI",
+        "source": "arXiv cs.AI",
+        "trust": "🔵 Academic",
+        "date": "2026-12-09"
+      }
+    ]
   },
   "tool_of_day": {
-    "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-    "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-    "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog .",
+    "title": "Secure your repository in two minutes with gh secure",
+    "link": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+    "summary": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog .",
     "pricing": "100% Free / Open Source",
     "use_case": "Developer productivity & AI prototyping"
   },
