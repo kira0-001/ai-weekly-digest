@@ -1,10 +1,10 @@
 {
   "_meta": {
     "schema_version": "2.0",
-    "generated_at": "2026-12-10T14:42:43.295980+00:00"
+    "generated_at": "2026-12-11T15:33:12.302092+00:00"
   },
-  "date": "2026-12-10",
-  "date_display": "Thursday, 10 December 2026 (08:12 PM IST)",
+  "date": "2026-12-11",
+  "date_display": "Friday, 11 December 2026 (09:02 PM IST)",
   "executive_summary": [
     "Top AI labs and open-source ecosystems shipped new models and tools over the last 48 hours.",
     "Research advancements in multimodal architectures and latency optimization continue to accelerate.",
@@ -12,6 +12,17 @@
   ],
   "sections": {
     "🚀 Big Launches": [
+      {
+        "title": "Investing in San Francisco",
+        "link": "https://openai.com/index/investing-in-san-francisco-housing",
+        "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+        "why_it_matters": "Key development from OpenAI Blog.",
+        "takeaway": "Architecture & industry alignment.",
+        "tag": "AI",
+        "source": "OpenAI Blog",
+        "trust": "🟢 Official",
+        "date": "2026-12-11"
+      },
       {
         "title": "Honoring human rights defenders",
         "link": "https://openai.com/index/honoring-human-rights-defenders",
@@ -21,21 +32,21 @@
         "tag": "AI",
         "source": "OpenAI Blog",
         "trust": "🟢 Official",
-        "date": "2026-12-10"
-      },
-      {
-        "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-        "link": "https://openai.com/index/violence-interventions-in-chatgpt",
-        "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-        "why_it_matters": "Key development from OpenAI Blog.",
-        "takeaway": "Architecture & industry alignment.",
-        "tag": "AI",
-        "source": "OpenAI Blog",
-        "trust": "🟢 Official",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       }
     ],
     "🛠️ Builder's Toolbox": [
+      {
+        "title": "Update on the May 2026 GitHub security incident",
+        "link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+        "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
+        "why_it_matters": "Key development from GitHub AI & ML Blog.",
+        "takeaway": "Architecture & industry alignment.",
+        "tag": "AI",
+        "source": "GitHub AI & ML Blog",
+        "trust": "🟢 Official",
+        "date": "2026-12-11"
+      },
       {
         "title": "GitHub availability report: November 2026",
         "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
@@ -45,18 +56,7 @@
         "tag": "AI",
         "source": "GitHub AI & ML Blog",
         "trust": "🟢 Official",
-        "date": "2026-12-10"
-      },
-      {
-        "title": "Creative coding from algoraves to quantum computing",
-        "link": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
-        "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog .",
-        "why_it_matters": "Key development from GitHub AI & ML Blog.",
-        "takeaway": "Architecture & industry alignment.",
-        "tag": "AI",
-        "source": "GitHub AI & ML Blog",
-        "trust": "🟢 Official",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       }
     ],
     "🎯 Interview Edge": [
@@ -69,7 +69,7 @@
         "tag": "AI",
         "source": "HF Trending Models",
         "trust": "🟡 News",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       },
       {
         "title": "microsoft/Phi-4-mini-instruct",
@@ -80,62 +80,62 @@
         "tag": "AI",
         "source": "HF Trending Models",
         "trust": "🟡 News",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       }
     ],
     "⚖️ Responsible AI": [
       {
-        "title": "A bill to provide for federal oversight of frontier AI [pdf]",
-        "link": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-        "summary": "Article URL: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf Comments URL: https://news.ycombinator.com/item?id=50833479 Points: 389 # Comments: 287",
+        "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+        "link": "https://www.anthropic.com/news/risk-report-updates",
+        "summary": "Article URL: https://www.anthropic.com/news/risk-report-updates Comments URL: https://news.ycombinator.com/item?id=50850547 Points: 105 # Comments: 86",
         "why_it_matters": "Key development from Hacker News AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
         "source": "Hacker News AI",
         "trust": "🟡 Community",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       },
       {
-        "title": "AI's water use is colossal – scientists are now revealing just how big",
-        "link": "https://www.nature.com/articles/d41586-026-04017-8",
-        "summary": "Article URL: https://www.nature.com/articles/d41586-026-04017-8 Comments URL: https://news.ycombinator.com/item?id=50824941 Points: 57 # Comments: 54",
+        "title": "OpenFace – a permanent archive for open-source AI models",
+        "link": "https://openface.co/",
+        "summary": "Article URL: https://openface.co/ Comments URL: https://news.ycombinator.com/item?id=50850418 Points: 229 # Comments: 59",
         "why_it_matters": "Key development from Hacker News AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
         "source": "Hacker News AI",
         "trust": "🟡 Community",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       }
     ],
     "🔮 On the Horizon": [
       {
-        "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
-        "link": "https://arxiv.org/abs/2612.13797",
-        "summary": "arXiv:2612.13797v1 Announce Type: new Abstract: Commercial music source-separation services are widely used for vocal isolation and instrumental extraction, yet standardized evaluations of their performance remain limited. This study presents a developer-conducted comparison of NeuralSound and Moises using all 50 recordings from the MUSDB18-HQ test set in a two-stem vocals/accompaniment setting. Both services processed identical, unmodified mixtures, and their outputs were…",
+        "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+        "link": "https://arxiv.org/abs/2612.15599",
+        "summary": "arXiv:2612.15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates many researcher degrees of freedom in the design of evaluations, where even seemingly minor design differences can substantially affect findings. We demonstrate this phenomenon through an analysis of…",
         "why_it_matters": "Key development from arXiv cs.AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
         "source": "arXiv cs.AI",
         "trust": "🔵 Academic",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       },
       {
-        "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
-        "link": "https://arxiv.org/abs/2612.13798",
-        "summary": "arXiv:2612.13798v1 Announce Type: new Abstract: Research now arrives in greater volume and larger pieces, some produced and checked by machines, and understanding has not been shown to keep pace. We ask what limits a researcher's understanding of a research article, and study one part by computation: how much a short assessment of a reader can save when the system's model…",
+        "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
+        "link": "https://arxiv.org/abs/2612.15625",
+        "summary": "arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but manually extending these taxonomies to new molecules remains a scalability challenge. We propose ChEBI2Logic, a pipeline for automatically translating natural language definitions of chemical classes in ChEBI into formal logic for rule-based and explainable chemical classification.…",
         "why_it_matters": "Key development from arXiv cs.AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
         "source": "arXiv cs.AI",
         "trust": "🔵 Academic",
-        "date": "2026-12-10"
+        "date": "2026-12-11"
       }
     ]
   },
   "tool_of_day": {
-    "title": "GitHub availability report: November 2026",
-    "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
-    "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
+    "title": "Update on the May 2026 GitHub security incident",
+    "link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+    "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
     "pricing": "100% Free / Open Source",
     "use_case": "Developer productivity & AI prototyping"
   },
