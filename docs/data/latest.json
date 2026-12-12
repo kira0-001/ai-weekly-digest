@@ -1,10 +1,10 @@
 {
   "_meta": {
     "schema_version": "2.0",
-    "generated_at": "2026-12-11T15:33:12.302092+00:00"
+    "generated_at": "2026-12-12T14:59:13.871173+00:00"
   },
-  "date": "2026-12-11",
-  "date_display": "Friday, 11 December 2026 (09:02 PM IST)",
+  "date": "2026-12-12",
+  "date_display": "Saturday, 12 December 2026 (08:28 PM IST)",
   "executive_summary": [
     "Top AI labs and open-source ecosystems shipped new models and tools over the last 48 hours.",
     "Research advancements in multimodal architectures and latency optimization continue to accelerate.",
@@ -13,26 +13,26 @@
   "sections": {
     "🚀 Big Launches": [
       {
-        "title": "Investing in San Francisco",
-        "link": "https://openai.com/index/investing-in-san-francisco-housing",
-        "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+        "title": "Introducing GPT‑6.3 Astra",
+        "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
         "why_it_matters": "Key development from OpenAI Blog.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
         "source": "OpenAI Blog",
         "trust": "🟢 Official",
-        "date": "2026-12-11"
+        "date": "2026-12-12"
       },
       {
-        "title": "Honoring human rights defenders",
-        "link": "https://openai.com/index/honoring-human-rights-defenders",
-        "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+        "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+        "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+        "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
         "why_it_matters": "Key development from OpenAI Blog.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
         "source": "OpenAI Blog",
         "trust": "🟢 Official",
-        "date": "2026-12-11"
+        "date": "2026-12-12"
       }
     ],
     "🛠️ Builder's Toolbox": [
@@ -45,18 +45,18 @@
         "tag": "AI",
         "source": "GitHub AI & ML Blog",
         "trust": "🟢 Official",
-        "date": "2026-12-11"
+        "date": "2026-12-12"
       },
       {
-        "title": "GitHub availability report: November 2026",
-        "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
-        "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
-        "why_it_matters": "Key development from GitHub AI & ML Blog.",
+        "title": "GPT-6.3 Astra in GitHub Copilot",
+        "link": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+        "summary": "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work. In early testing, GPT-6.3 Astra sol… The post GPT-6.3 Astra in GitHub Copilot appeared first on The GitHub Blog .",
+        "why_it_matters": "Key development from GitHub Changelog.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
-        "source": "GitHub AI & ML Blog",
+        "source": "GitHub Changelog",
         "trust": "🟢 Official",
-        "date": "2026-12-11"
+        "date": "2026-12-12"
       }
     ],
     "🎯 Interview Edge": [
@@ -69,7 +69,7 @@
         "tag": "AI",
         "source": "HF Trending Models",
         "trust": "🟡 News",
-        "date": "2026-12-11"
+        "date": "2026-12-12"
       },
       {
         "title": "microsoft/Phi-4-mini-instruct",
@@ -80,55 +80,44 @@
         "tag": "AI",
         "source": "HF Trending Models",
         "trust": "🟡 News",
-        "date": "2026-12-11"
+        "date": "2026-12-12"
       }
     ],
     "⚖️ Responsible AI": [
       {
-        "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-        "link": "https://www.anthropic.com/news/risk-report-updates",
-        "summary": "Article URL: https://www.anthropic.com/news/risk-report-updates Comments URL: https://news.ycombinator.com/item?id=50850547 Points: 105 # Comments: 86",
+        "title": "Search smuggling: AI rigs its research to prove its point",
+        "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+        "summary": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 377 # Comments: 114",
         "why_it_matters": "Key development from Hacker News AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
         "source": "Hacker News AI",
         "trust": "🟡 Community",
-        "date": "2026-12-11"
+        "date": "2026-12-12"
       },
       {
-        "title": "OpenFace – a permanent archive for open-source AI models",
-        "link": "https://openface.co/",
-        "summary": "Article URL: https://openface.co/ Comments URL: https://news.ycombinator.com/item?id=50850418 Points: 229 # Comments: 59",
+        "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+        "link": "https://eraofai.org/",
+        "summary": "Article URL: https://eraofai.org/ Comments URL: https://news.ycombinator.com/item?id=50861666 Points: 86 # Comments: 29",
         "why_it_matters": "Key development from Hacker News AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
         "source": "Hacker News AI",
         "trust": "🟡 Community",
-        "date": "2026-12-11"
+        "date": "2026-12-12"
       }
     ],
     "🔮 On the Horizon": [
       {
-        "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
-        "link": "https://arxiv.org/abs/2612.15599",
-        "summary": "arXiv:2612.15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates many researcher degrees of freedom in the design of evaluations, where even seemingly minor design differences can substantially affect findings. We demonstrate this phenomenon through an analysis of…",
-        "why_it_matters": "Key development from arXiv cs.AI.",
+        "title": "10 years: From a landmark paper to one million AI eye screenings",
+        "link": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+        "summary": "Health & Bioscience",
+        "why_it_matters": "Key development from Google Research Blog.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
-        "source": "arXiv cs.AI",
-        "trust": "🔵 Academic",
-        "date": "2026-12-11"
-      },
-      {
-        "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
-        "link": "https://arxiv.org/abs/2612.15625",
-        "summary": "arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but manually extending these taxonomies to new molecules remains a scalability challenge. We propose ChEBI2Logic, a pipeline for automatically translating natural language definitions of chemical classes in ChEBI into formal logic for rule-based and explainable chemical classification.…",
-        "why_it_matters": "Key development from arXiv cs.AI.",
-        "takeaway": "Architecture & industry alignment.",
-        "tag": "AI",
-        "source": "arXiv cs.AI",
-        "trust": "🔵 Academic",
-        "date": "2026-12-11"
+        "source": "Google Research Blog",
+        "trust": "🟢 Official",
+        "date": "2026-12-12"
       }
     ]
   },
