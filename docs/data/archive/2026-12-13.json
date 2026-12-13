@@ -1,0 +1,132 @@
+{
+  "_meta": {
+    "schema_version": "2.0",
+    "generated_at": "2026-12-13T13:44:01.974917+00:00"
+  },
+  "date": "2026-12-13",
+  "date_display": "Sunday, 13 December 2026 (07:13 PM IST)",
+  "executive_summary": [
+    "Top AI labs and open-source ecosystems shipped new models and tools over the last 48 hours.",
+    "Research advancements in multimodal architectures and latency optimization continue to accelerate.",
+    "Developer platforms expanding free inference tiers and edge compute toolkits."
+  ],
+  "sections": {
+    "🚀 Big Launches": [
+      {
+        "title": "Introducing GPT‑6.3 Astra",
+        "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+        "why_it_matters": "Key development from OpenAI Blog.",
+        "takeaway": "Architecture & industry alignment.",
+        "tag": "AI",
+        "source": "OpenAI Blog",
+        "trust": "🟢 Official",
+        "date": "2026-12-13"
+      },
+      {
+        "title": "Easing power grid congestion",
+        "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+        "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+        "why_it_matters": "Key development from DeepMind.",
+        "takeaway": "Architecture & industry alignment.",
+        "tag": "AI",
+        "source": "DeepMind",
+        "trust": "🟢 Official",
+        "date": "2026-12-13"
+      }
+    ],
+    "🛠️ Builder's Toolbox": [
+      {
+        "title": "Decision models in GitHub Copilot",
+        "link": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+        "summary": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub Copilot appeared first on The GitHub Blog .",
+        "why_it_matters": "Key development from GitHub Changelog.",
+        "takeaway": "Architecture & industry alignment.",
+        "tag": "AI",
+        "source": "GitHub Changelog",
+        "trust": "🟢 Official",
+        "date": "2026-12-13"
+      },
+      {
+        "title": "GPT-6.3 Astra in GitHub Copilot",
+        "link": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+        "summary": "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work. In early testing, GPT-6.3 Astra sol… The post GPT-6.3 Astra in GitHub Copilot appeared first on The GitHub Blog .",
+        "why_it_matters": "Key development from GitHub Changelog.",
+        "takeaway": "Architecture & industry alignment.",
+        "tag": "AI",
+        "source": "GitHub Changelog",
+        "trust": "🟢 Official",
+        "date": "2026-12-13"
+      }
+    ],
+    "🎯 Interview Edge": [
+      {
+        "title": "Wan-AI/Wan2.1-T2V-1.3B",
+        "link": "https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B",
+        "summary": "Wan-AI/Wan2.1-T2V-1.3B",
+        "why_it_matters": "Key development from HF Trending Models.",
+        "takeaway": "Architecture & industry alignment.",
+        "tag": "AI",
+        "source": "HF Trending Models",
+        "trust": "🟡 News",
+        "date": "2026-12-13"
+      },
+      {
+        "title": "microsoft/Phi-4-mini-instruct",
+        "link": "https://huggingface.co/microsoft/Phi-4-mini-instruct",
+        "summary": "microsoft/Phi-4-mini-instruct",
+        "why_it_matters": "Key development from HF Trending Models.",
+        "takeaway": "Architecture & industry alignment.",
+        "tag": "AI",
+        "source": "HF Trending Models",
+        "trust": "🟡 News",
+        "date": "2026-12-13"
+      }
+    ],
+    "⚖️ Responsible AI": [
+      {
+        "title": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
+        "link": "https://www.marktechpost.com/2026/12/13/how-llms-are-trained/",
+        "summary": "LLMs are trained in 2 phases. Pretraining predicts the next token over trillions of tokens. Post-training adds SFT, preference optimization and RL. Here is each stage, with the numbers from Llama 3, Chinchilla, InstructGPT and DeepSeek. The post How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models appeared first on MarkTechPost .",
+        "why_it_matters": "Key development from MarkTechPost AI.",
+        "takeaway": "Architecture & industry alignment.",
+        "tag": "AI",
+        "source": "MarkTechPost AI",
+        "trust": "🟡 News",
+        "date": "2026-12-13"
+      },
+      {
+        "title": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
+        "link": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
+        "summary": "Google DeepMind released AlphaFold Kinome, an AlphaFold 3 based model that ranks which serine/threonine kinase phosphorylates a protein site. It ships 154.7M predictions across 6 species in the AlphaFold Database. The post Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species appeared first on MarkTechPost .",
+        "why_it_matters": "Key development from MarkTechPost AI.",
+        "takeaway": "Architecture & industry alignment.",
+        "tag": "AI",
+        "source": "MarkTechPost AI",
+        "trust": "🟡 News",
+        "date": "2026-12-13"
+      }
+    ],
+    "🔮 On the Horizon": [
+      {
+        "title": "10 years: From a landmark paper to one million AI eye screenings",
+        "link": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+        "summary": "Health & Bioscience",
+        "why_it_matters": "Key development from Google Research Blog.",
+        "takeaway": "Architecture & industry alignment.",
+        "tag": "AI",
+        "source": "Google Research Blog",
+        "trust": "🟢 Official",
+        "date": "2026-12-13"
+      }
+    ]
+  },
+  "tool_of_day": {
+    "title": "Decision models in GitHub Copilot",
+    "link": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+    "summary": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub Copilot appeared first on The GitHub Blog .",
+    "pricing": "100% Free / Open Source",
+    "use_case": "Developer productivity & AI prototyping"
+  },
+  "hot_take": "Strong ecosystem velocity across both proprietary platforms and open-source models today."
+}

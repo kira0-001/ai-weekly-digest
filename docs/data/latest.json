@@ -1,10 +1,10 @@
 {
   "_meta": {
     "schema_version": "2.0",
-    "generated_at": "2026-12-12T14:59:13.871173+00:00"
+    "generated_at": "2026-12-13T13:44:01.974917+00:00"
   },
-  "date": "2026-12-12",
-  "date_display": "Saturday, 12 December 2026 (08:28 PM IST)",
+  "date": "2026-12-13",
+  "date_display": "Sunday, 13 December 2026 (07:13 PM IST)",
   "executive_summary": [
     "Top AI labs and open-source ecosystems shipped new models and tools over the last 48 hours.",
     "Research advancements in multimodal architectures and latency optimization continue to accelerate.",
@@ -21,31 +21,31 @@
         "tag": "AI",
         "source": "OpenAI Blog",
         "trust": "🟢 Official",
-        "date": "2026-12-12"
+        "date": "2026-12-13"
       },
       {
-        "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-        "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-        "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-        "why_it_matters": "Key development from OpenAI Blog.",
+        "title": "Easing power grid congestion",
+        "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+        "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+        "why_it_matters": "Key development from DeepMind.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
-        "source": "OpenAI Blog",
+        "source": "DeepMind",
         "trust": "🟢 Official",
-        "date": "2026-12-12"
+        "date": "2026-12-13"
       }
     ],
     "🛠️ Builder's Toolbox": [
       {
-        "title": "Update on the May 2026 GitHub security incident",
-        "link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-        "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
-        "why_it_matters": "Key development from GitHub AI & ML Blog.",
+        "title": "Decision models in GitHub Copilot",
+        "link": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+        "summary": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub Copilot appeared first on The GitHub Blog .",
+        "why_it_matters": "Key development from GitHub Changelog.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
-        "source": "GitHub AI & ML Blog",
+        "source": "GitHub Changelog",
         "trust": "🟢 Official",
-        "date": "2026-12-12"
+        "date": "2026-12-13"
       },
       {
         "title": "GPT-6.3 Astra in GitHub Copilot",
@@ -56,7 +56,7 @@
         "tag": "AI",
         "source": "GitHub Changelog",
         "trust": "🟢 Official",
-        "date": "2026-12-12"
+        "date": "2026-12-13"
       }
     ],
     "🎯 Interview Edge": [
@@ -69,7 +69,7 @@
         "tag": "AI",
         "source": "HF Trending Models",
         "trust": "🟡 News",
-        "date": "2026-12-12"
+        "date": "2026-12-13"
       },
       {
         "title": "microsoft/Phi-4-mini-instruct",
@@ -80,31 +80,31 @@
         "tag": "AI",
         "source": "HF Trending Models",
         "trust": "🟡 News",
-        "date": "2026-12-12"
+        "date": "2026-12-13"
       }
     ],
     "⚖️ Responsible AI": [
       {
-        "title": "Search smuggling: AI rigs its research to prove its point",
-        "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-        "summary": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 377 # Comments: 114",
-        "why_it_matters": "Key development from Hacker News AI.",
+        "title": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
+        "link": "https://www.marktechpost.com/2026/12/13/how-llms-are-trained/",
+        "summary": "LLMs are trained in 2 phases. Pretraining predicts the next token over trillions of tokens. Post-training adds SFT, preference optimization and RL. Here is each stage, with the numbers from Llama 3, Chinchilla, InstructGPT and DeepSeek. The post How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models appeared first on MarkTechPost .",
+        "why_it_matters": "Key development from MarkTechPost AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
-        "source": "Hacker News AI",
-        "trust": "🟡 Community",
-        "date": "2026-12-12"
+        "source": "MarkTechPost AI",
+        "trust": "🟡 News",
+        "date": "2026-12-13"
       },
       {
-        "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-        "link": "https://eraofai.org/",
-        "summary": "Article URL: https://eraofai.org/ Comments URL: https://news.ycombinator.com/item?id=50861666 Points: 86 # Comments: 29",
-        "why_it_matters": "Key development from Hacker News AI.",
+        "title": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
+        "link": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
+        "summary": "Google DeepMind released AlphaFold Kinome, an AlphaFold 3 based model that ranks which serine/threonine kinase phosphorylates a protein site. It ships 154.7M predictions across 6 species in the AlphaFold Database. The post Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species appeared first on MarkTechPost .",
+        "why_it_matters": "Key development from MarkTechPost AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
-        "source": "Hacker News AI",
-        "trust": "🟡 Community",
-        "date": "2026-12-12"
+        "source": "MarkTechPost AI",
+        "trust": "🟡 News",
+        "date": "2026-12-13"
       }
     ],
     "🔮 On the Horizon": [
@@ -117,14 +117,14 @@
         "tag": "AI",
         "source": "Google Research Blog",
         "trust": "🟢 Official",
-        "date": "2026-12-12"
+        "date": "2026-12-13"
       }
     ]
   },
   "tool_of_day": {
-    "title": "Update on the May 2026 GitHub security incident",
-    "link": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-    "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
+    "title": "Decision models in GitHub Copilot",
+    "link": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+    "summary": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub Copilot appeared first on The GitHub Blog .",
     "pricing": "100% Free / Open Source",
     "use_case": "Developer productivity & AI prototyping"
   },
