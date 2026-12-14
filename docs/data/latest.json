@@ -1,10 +1,10 @@
 {
   "_meta": {
     "schema_version": "2.0",
-    "generated_at": "2026-12-13T13:44:01.974917+00:00"
+    "generated_at": "2026-12-14T14:41:17.737377+00:00"
   },
-  "date": "2026-12-13",
-  "date_display": "Sunday, 13 December 2026 (07:13 PM IST)",
+  "date": "2026-12-14",
+  "date_display": "Monday, 14 December 2026 (08:10 PM IST)",
   "executive_summary": [
     "Top AI labs and open-source ecosystems shipped new models and tools over the last 48 hours.",
     "Research advancements in multimodal architectures and latency optimization continue to accelerate.",
@@ -13,26 +13,26 @@
   "sections": {
     "🚀 Big Launches": [
       {
-        "title": "Introducing GPT‑6.3 Astra",
-        "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-        "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-        "why_it_matters": "Key development from OpenAI Blog.",
+        "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+        "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+        "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+        "why_it_matters": "Key development from TechCrunch AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
-        "source": "OpenAI Blog",
-        "trust": "🟢 Official",
-        "date": "2026-12-13"
+        "source": "TechCrunch AI",
+        "trust": "🟡 News",
+        "date": "2026-12-14"
       },
       {
-        "title": "Easing power grid congestion",
-        "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-        "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-        "why_it_matters": "Key development from DeepMind.",
+        "title": "Claude users’ biggest request is AI safety",
+        "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+        "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+        "why_it_matters": "Key development from TechCrunch AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
-        "source": "DeepMind",
-        "trust": "🟢 Official",
-        "date": "2026-12-13"
+        "source": "TechCrunch AI",
+        "trust": "🟡 News",
+        "date": "2026-12-14"
       }
     ],
     "🛠️ Builder's Toolbox": [
@@ -45,18 +45,7 @@
         "tag": "AI",
         "source": "GitHub Changelog",
         "trust": "🟢 Official",
-        "date": "2026-12-13"
-      },
-      {
-        "title": "GPT-6.3 Astra in GitHub Copilot",
-        "link": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
-        "summary": "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work. In early testing, GPT-6.3 Astra sol… The post GPT-6.3 Astra in GitHub Copilot appeared first on The GitHub Blog .",
-        "why_it_matters": "Key development from GitHub Changelog.",
-        "takeaway": "Architecture & industry alignment.",
-        "tag": "AI",
-        "source": "GitHub Changelog",
-        "trust": "🟢 Official",
-        "date": "2026-12-13"
+        "date": "2026-12-14"
       }
     ],
     "🎯 Interview Edge": [
@@ -69,7 +58,7 @@
         "tag": "AI",
         "source": "HF Trending Models",
         "trust": "🟡 News",
-        "date": "2026-12-13"
+        "date": "2026-12-14"
       },
       {
         "title": "microsoft/Phi-4-mini-instruct",
@@ -80,44 +69,55 @@
         "tag": "AI",
         "source": "HF Trending Models",
         "trust": "🟡 News",
-        "date": "2026-12-13"
+        "date": "2026-12-14"
       }
     ],
     "⚖️ Responsible AI": [
       {
-        "title": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
-        "link": "https://www.marktechpost.com/2026/12/13/how-llms-are-trained/",
-        "summary": "LLMs are trained in 2 phases. Pretraining predicts the next token over trillions of tokens. Post-training adds SFT, preference optimization and RL. Here is each stage, with the numbers from Llama 3, Chinchilla, InstructGPT and DeepSeek. The post How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models appeared first on MarkTechPost .",
-        "why_it_matters": "Key development from MarkTechPost AI.",
+        "title": "Young viewers are losing interest in AI-made content",
+        "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+        "summary": "Article URL: https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/ Comments URL: https://news.ycombinator.com/item?id=50883914 Points: 540 # Comments: 687",
+        "why_it_matters": "Key development from Hacker News AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
-        "source": "MarkTechPost AI",
-        "trust": "🟡 News",
-        "date": "2026-12-13"
+        "source": "Hacker News AI",
+        "trust": "🟡 Community",
+        "date": "2026-12-14"
       },
       {
-        "title": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
-        "link": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
-        "summary": "Google DeepMind released AlphaFold Kinome, an AlphaFold 3 based model that ranks which serine/threonine kinase phosphorylates a protein site. It ships 154.7M predictions across 6 species in the AlphaFold Database. The post Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species appeared first on MarkTechPost .",
-        "why_it_matters": "Key development from MarkTechPost AI.",
+        "title": "AI is writing the equivalent of the public internet every 15 days",
+        "link": "https://www.sid.ai/research/llm-output-vs-human-text",
+        "summary": "Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 424 # Comments: 277",
+        "why_it_matters": "Key development from Hacker News AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
-        "source": "MarkTechPost AI",
-        "trust": "🟡 News",
-        "date": "2026-12-13"
+        "source": "Hacker News AI",
+        "trust": "🟡 Community",
+        "date": "2026-12-14"
       }
     ],
     "🔮 On the Horizon": [
       {
-        "title": "10 years: From a landmark paper to one million AI eye screenings",
-        "link": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
-        "summary": "Health & Bioscience",
-        "why_it_matters": "Key development from Google Research Blog.",
+        "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+        "link": "https://arxiv.org/abs/2612.17398",
+        "summary": "arXiv:2612.17398v1 Announce Type: new Abstract: Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended to capture. We present a semantic-fidelity audit of selected declarations from Anthropic's Lean formalisation of Fermat's Last Theorem. After two exploratory cases developed the protocol, we froze it and applied it prospectively to three further…",
+        "why_it_matters": "Key development from arXiv cs.AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
-        "source": "Google Research Blog",
-        "trust": "🟢 Official",
-        "date": "2026-12-13"
+        "source": "arXiv cs.AI",
+        "trust": "🔵 Academic",
+        "date": "2026-12-14"
+      },
+      {
+        "title": "LLMs as Automated Trading Strategy Generators",
+        "link": "https://arxiv.org/abs/2612.17405",
+        "summary": "arXiv:2612.17405v1 Announce Type: new Abstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. Pure LLM prompting is often brittle, opaque and non-deterministic. We propose an agentic framework for synthesizing inspectable executable artifacts. The framework grounds reasoning using external context and summary statistics extracted from historical data…",
+        "why_it_matters": "Key development from arXiv cs.AI.",
+        "takeaway": "Architecture & industry alignment.",
+        "tag": "AI",
+        "source": "arXiv cs.AI",
+        "trust": "🔵 Academic",
+        "date": "2026-12-14"
       }
     ]
   },
