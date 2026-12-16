@@ -1,10 +1,10 @@
 {
   "_meta": {
     "schema_version": "2.0",
-    "generated_at": "2026-12-15T19:44:50.272081+00:00"
+    "generated_at": "2026-12-16T11:51:47.073680+00:00"
   },
-  "date": "2026-12-15",
-  "date_display": "Wednesday, 16 December 2026 (01:14 AM IST)",
+  "date": "2026-12-16",
+  "date_display": "Wednesday, 16 December 2026 (05:21 PM IST)",
   "executive_summary": [
     "Top AI labs and open-source ecosystems shipped new models and tools over the last 48 hours.",
     "Research advancements in multimodal architectures and latency optimization continue to accelerate.",
@@ -13,15 +13,15 @@
   "sections": {
     "🚀 Big Launches": [
       {
-        "title": "The judgement bubble",
-        "link": "https://openai.com/index/the-judgement-bubble",
-        "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+        "title": "How Deutsche Telekom turns conversation into connection",
+        "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+        "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
         "why_it_matters": "Key development from OpenAI Blog.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
         "source": "OpenAI Blog",
         "trust": "🟢 Official",
-        "date": "2026-12-15"
+        "date": "2026-12-16"
       },
       {
         "title": "Dynamic Weird Machine Programming",
@@ -32,7 +32,7 @@
         "tag": "AI",
         "source": "OpenAI Blog",
         "trust": "🟢 Official",
-        "date": "2026-12-15"
+        "date": "2026-12-16"
       }
     ],
     "🛠️ Builder's Toolbox": [
@@ -45,18 +45,18 @@
         "tag": "AI",
         "source": "GitHub AI & ML Blog",
         "trust": "🟢 Official",
-        "date": "2026-12-15"
+        "date": "2026-12-16"
       },
       {
-        "title": "GitHub Copilot now supports computer use in cloud sessions",
-        "link": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
-        "summary": "You can now ask GitHub Copilot to run, test, and debug applications in the cloud without setting them up on your machine. The post GitHub Copilot now supports computer use in cloud sessions appeared first on The GitHub Blog .",
+        "title": "Secret scanning adds detectors for Datadog and Siemens",
+        "link": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/",
+        "summary": "Secret scanning now alerts you when it detects Datadog v2 application keys or Siemens code tokens in your repositories. The post Secret scanning adds detectors for Datadog and Siemens appeared first on The GitHub Blog .",
         "why_it_matters": "Key development from GitHub Changelog.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
         "source": "GitHub Changelog",
         "trust": "🟢 Official",
-        "date": "2026-12-15"
+        "date": "2026-12-16"
       }
     ],
     "🎯 Interview Edge": [
@@ -69,7 +69,7 @@
         "tag": "AI",
         "source": "HF Trending Models",
         "trust": "🟡 News",
-        "date": "2026-12-15"
+        "date": "2026-12-16"
       },
       {
         "title": "microsoft/Phi-4-mini-instruct",
@@ -80,55 +80,55 @@
         "tag": "AI",
         "source": "HF Trending Models",
         "trust": "🟡 News",
-        "date": "2026-12-15"
+        "date": "2026-12-16"
       }
     ],
     "⚖️ Responsible AI": [
       {
-        "title": "Genmo Introduces Mochi 2: A 45B World Model for Robot Control",
-        "link": "https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/",
-        "summary": "Genmo has introduced the Mochi 2 world model, a 45B system that simulates robots and controls them zero-shot. It reports 59.6% on MolmoSpaces and real-time pipelined control on 1 NVIDIA B200. The post Genmo Introduces Mochi 2: A 45B World Model for Robot Control appeared first on MarkTechPost .",
-        "why_it_matters": "Key development from MarkTechPost AI.",
+        "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+        "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+        "summary": "Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/ Comments URL: https://news.ycombinator.com/item?id=50917761 Points: 84 # Comments: 38",
+        "why_it_matters": "Key development from Hacker News AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
-        "source": "MarkTechPost AI",
-        "trust": "🟡 News",
-        "date": "2026-12-15"
+        "source": "Hacker News AI",
+        "trust": "🟡 Community",
+        "date": "2026-12-16"
       },
       {
-        "title": "OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac",
-        "link": "https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/",
-        "summary": "OpenAI Skydive is a new ChatGPT desktop mode for macOS that streams live video of your screen to the model. It acts on voice or text and finishes OSWorld 2.1 tasks in about 2 minutes, down from 11. The post OpenAI Skydive Brings Real-Time Voice Computer Use to ChatGPT on Mac appeared first on MarkTechPost .",
-        "why_it_matters": "Key development from MarkTechPost AI.",
+        "title": "AI attack tools are making margin calls on tech debt",
+        "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+        "summary": "Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/ Comments URL: https://news.ycombinator.com/item?id=50914441 Points: 252 # Comments: 173",
+        "why_it_matters": "Key development from Hacker News AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
-        "source": "MarkTechPost AI",
-        "trust": "🟡 News",
-        "date": "2026-12-15"
+        "source": "Hacker News AI",
+        "trust": "🟡 Community",
+        "date": "2026-12-16"
       }
     ],
     "🔮 On the Horizon": [
       {
-        "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
-        "link": "https://arxiv.org/abs/2612.19048",
-        "summary": "arXiv:2612.19048v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts. Recent studies have reported lower mathematical reasoning accuracy when standard benchmarks are culturally adapted to non-Western settings, interpreting this degradation as evidence of cultural bias in mathematical reasoning. However, cultural…",
+        "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+        "link": "https://arxiv.org/abs/2612.22966",
+        "summary": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states through dialogue history, outdated results propagating due to lack of dependency-aware failure mechanisms for parameter changes, and process standards relying on fragile…",
         "why_it_matters": "Key development from arXiv cs.AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
         "source": "arXiv cs.AI",
         "trust": "🔵 Academic",
-        "date": "2026-12-15"
+        "date": "2026-12-16"
       },
       {
-        "title": "The Last Mile of Model Safety: Targeted Model Repair",
-        "link": "https://arxiv.org/abs/2612.19057",
-        "summary": "arXiv:2612.19057v1 Announce Type: new Abstract: An organization may depend on a foundation model that meets its requirements for capability, latency, infrastructure, and workflow integration, yet fails one bounded behavioral requirement. It then needs to correct the failed behavior without reopening behavior it has already tested and approved. We study targeted model repair: a controlled offline update to an existing checkpoint,…",
+        "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+        "link": "https://arxiv.org/abs/2612.22969",
+        "summary": "arXiv:2612.22969v1 Announce Type: new Abstract: Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which can be costly or impractical when environments are not replayable or supervision arrives only after deployment. We introduce SkillRefiner, an offline method that refines deployed agent skills from historical execution traces…",
         "why_it_matters": "Key development from arXiv cs.AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
         "source": "arXiv cs.AI",
         "trust": "🔵 Academic",
-        "date": "2026-12-15"
+        "date": "2026-12-16"
       }
     ]
   },
