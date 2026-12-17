@@ -1,10 +1,10 @@
 {
   "_meta": {
     "schema_version": "2.0",
-    "generated_at": "2026-12-16T11:51:47.073680+00:00"
+    "generated_at": "2026-12-17T06:21:20.964313+00:00"
   },
-  "date": "2026-12-16",
-  "date_display": "Wednesday, 16 December 2026 (05:21 PM IST)",
+  "date": "2026-12-17",
+  "date_display": "Thursday, 17 December 2026 (11:50 AM IST)",
   "executive_summary": [
     "Top AI labs and open-source ecosystems shipped new models and tools over the last 48 hours.",
     "Research advancements in multimodal architectures and latency optimization continue to accelerate.",
@@ -21,21 +21,32 @@
         "tag": "AI",
         "source": "OpenAI Blog",
         "trust": "🟢 Official",
-        "date": "2026-12-16"
+        "date": "2026-12-17"
       },
       {
-        "title": "Dynamic Weird Machine Programming",
-        "link": "https://openai.com/index/dynamic-weird-machine-programming",
-        "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+        "title": "How Brex is testing Daybreak to speed up security reviews",
+        "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+        "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
         "why_it_matters": "Key development from OpenAI Blog.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
         "source": "OpenAI Blog",
         "trust": "🟢 Official",
-        "date": "2026-12-16"
+        "date": "2026-12-17"
       }
     ],
     "🛠️ Builder's Toolbox": [
+      {
+        "title": "How to use evals to make GitHub Copilot more effective",
+        "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+        "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
+        "why_it_matters": "Key development from GitHub AI & ML Blog.",
+        "takeaway": "Architecture & industry alignment.",
+        "tag": "AI",
+        "source": "GitHub AI & ML Blog",
+        "trust": "🟢 Official",
+        "date": "2026-12-17"
+      },
       {
         "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
         "link": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
@@ -45,18 +56,7 @@
         "tag": "AI",
         "source": "GitHub AI & ML Blog",
         "trust": "🟢 Official",
-        "date": "2026-12-16"
-      },
-      {
-        "title": "Secret scanning adds detectors for Datadog and Siemens",
-        "link": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/",
-        "summary": "Secret scanning now alerts you when it detects Datadog v2 application keys or Siemens code tokens in your repositories. The post Secret scanning adds detectors for Datadog and Siemens appeared first on The GitHub Blog .",
-        "why_it_matters": "Key development from GitHub Changelog.",
-        "takeaway": "Architecture & industry alignment.",
-        "tag": "AI",
-        "source": "GitHub Changelog",
-        "trust": "🟢 Official",
-        "date": "2026-12-16"
+        "date": "2026-12-17"
       }
     ],
     "🎯 Interview Edge": [
@@ -69,7 +69,7 @@
         "tag": "AI",
         "source": "HF Trending Models",
         "trust": "🟡 News",
-        "date": "2026-12-16"
+        "date": "2026-12-17"
       },
       {
         "title": "microsoft/Phi-4-mini-instruct",
@@ -80,62 +80,62 @@
         "tag": "AI",
         "source": "HF Trending Models",
         "trust": "🟡 News",
-        "date": "2026-12-16"
+        "date": "2026-12-17"
       }
     ],
     "⚖️ Responsible AI": [
       {
-        "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-        "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-        "summary": "Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/ Comments URL: https://news.ycombinator.com/item?id=50917761 Points: 84 # Comments: 38",
+        "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+        "link": "https://wisdomtable.ai/",
+        "summary": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPad, by talking it through with Claude. The idea is simple: bring a real…",
         "why_it_matters": "Key development from Hacker News AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
         "source": "Hacker News AI",
         "trust": "🟡 Community",
-        "date": "2026-12-16"
+        "date": "2026-12-17"
       },
       {
-        "title": "AI attack tools are making margin calls on tech debt",
-        "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-        "summary": "Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/ Comments URL: https://news.ycombinator.com/item?id=50914441 Points: 252 # Comments: 173",
+        "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
+        "link": "https://news.ycombinator.com/item?id=50922488",
+        "summary": "I ask this here, because I see it here so often. HN seems to be biased in favor of AI, possibly through bots, or possibly authentically. I don't have enough information to differentiate. For some topics, it's obviously bots - see Waymo. I also feel glee- at the prospect of all of the tech companies that have used their monopolistic…",
         "why_it_matters": "Key development from Hacker News AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
         "source": "Hacker News AI",
         "trust": "🟡 Community",
-        "date": "2026-12-16"
+        "date": "2026-12-17"
       }
     ],
     "🔮 On the Horizon": [
       {
-        "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
-        "link": "https://arxiv.org/abs/2612.22966",
-        "summary": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states through dialogue history, outdated results propagating due to lack of dependency-aware failure mechanisms for parameter changes, and process standards relying on fragile…",
-        "why_it_matters": "Key development from arXiv cs.AI.",
+        "title": "Building planetary resilience against disease outbreaks",
+        "link": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+        "summary": "Earth AI",
+        "why_it_matters": "Key development from Google Research Blog.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
-        "source": "arXiv cs.AI",
-        "trust": "🔵 Academic",
-        "date": "2026-12-16"
+        "source": "Google Research Blog",
+        "trust": "🟢 Official",
+        "date": "2026-12-17"
       },
       {
-        "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
-        "link": "https://arxiv.org/abs/2612.22969",
-        "summary": "arXiv:2612.22969v1 Announce Type: new Abstract: Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which can be costly or impractical when environments are not replayable or supervision arrives only after deployment. We introduce SkillRefiner, an offline method that refines deployed agent skills from historical execution traces…",
-        "why_it_matters": "Key development from arXiv cs.AI.",
+        "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+        "link": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+        "summary": "Algorithms & Theory",
+        "why_it_matters": "Key development from Google Research Blog.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
-        "source": "arXiv cs.AI",
-        "trust": "🔵 Academic",
-        "date": "2026-12-16"
+        "source": "Google Research Blog",
+        "trust": "🟢 Official",
+        "date": "2026-12-17"
       }
     ]
   },
   "tool_of_day": {
-    "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-    "link": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-    "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
+    "title": "How to use evals to make GitHub Copilot more effective",
+    "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+    "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
     "pricing": "100% Free / Open Source",
     "use_case": "Developer productivity & AI prototyping"
   },
