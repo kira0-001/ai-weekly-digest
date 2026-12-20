@@ -1,10 +1,10 @@
 {
   "_meta": {
     "schema_version": "2.0",
-    "generated_at": "2026-12-19T05:34:55.955967+00:00"
+    "generated_at": "2026-12-20T05:29:14.608282+00:00"
   },
-  "date": "2026-12-19",
-  "date_display": "Saturday, 19 December 2026 (11:04 AM IST)",
+  "date": "2026-12-20",
+  "date_display": "Sunday, 20 December 2026 (10:58 AM IST)",
   "executive_summary": [
     "Top AI labs and open-source ecosystems shipped new models and tools over the last 48 hours.",
     "Research advancements in multimodal architectures and latency optimization continue to accelerate.",
@@ -21,7 +21,7 @@
         "tag": "AI",
         "source": "OpenAI Blog",
         "trust": "🟢 Official",
-        "date": "2026-12-19"
+        "date": "2026-12-20"
       },
       {
         "title": "How we built Intelligent UI in ChatGPT",
@@ -32,7 +32,7 @@
         "tag": "AI",
         "source": "OpenAI Blog",
         "trust": "🟢 Official",
-        "date": "2026-12-19"
+        "date": "2026-12-20"
       }
     ],
     "🛠️ Builder's Toolbox": [
@@ -45,18 +45,18 @@
         "tag": "AI",
         "source": "GitHub AI & ML Blog",
         "trust": "🟢 Official",
-        "date": "2026-12-19"
+        "date": "2026-12-20"
       },
       {
-        "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-        "link": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
-        "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog .",
-        "why_it_matters": "Key development from GitHub AI & ML Blog.",
+        "title": "GitHub Copilot models deprecated on December 18, 2026",
+        "link": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+        "summary": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). The post GitHub Copilot models deprecated on December 18, 2026 appeared first on The GitHub Blog .",
+        "why_it_matters": "Key development from GitHub Changelog.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
-        "source": "GitHub AI & ML Blog",
+        "source": "GitHub Changelog",
         "trust": "🟢 Official",
-        "date": "2026-12-19"
+        "date": "2026-12-20"
       }
     ],
     "🎯 Interview Edge": [
@@ -69,7 +69,7 @@
         "tag": "AI",
         "source": "HF Trending Models",
         "trust": "🟡 News",
-        "date": "2026-12-19"
+        "date": "2026-12-20"
       },
       {
         "title": "microsoft/Phi-4-mini-instruct",
@@ -80,31 +80,31 @@
         "tag": "AI",
         "source": "HF Trending Models",
         "trust": "🟡 News",
-        "date": "2026-12-19"
+        "date": "2026-12-20"
       }
     ],
     "⚖️ Responsible AI": [
       {
-        "title": "Expanding our safeguards on AI research",
-        "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-        "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 248 # Comments: 209",
+        "title": "Cancel Claude and Keep AI Research Open",
+        "link": "https://dumpclaude.com/",
+        "summary": "Article URL: https://dumpclaude.com/ Comments URL: https://news.ycombinator.com/item?id=50970379 Points: 245 # Comments: 58",
         "why_it_matters": "Key development from Hacker News AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
         "source": "Hacker News AI",
         "trust": "🟡 Community",
-        "date": "2026-12-19"
+        "date": "2026-12-20"
       },
       {
-        "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
-        "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
-        "summary": "Article URL: https://twitter.com/NeelNanda5/status/2134011578966216936 Comments URL: https://news.ycombinator.com/item?id=50956920 Points: 136 # Comments: 227",
+        "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
+        "link": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
+        "summary": "Article URL: https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/ Comments URL: https://news.ycombinator.com/item?id=50969502 Points: 61 # Comments: 20",
         "why_it_matters": "Key development from Hacker News AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
         "source": "Hacker News AI",
         "trust": "🟡 Community",
-        "date": "2026-12-19"
+        "date": "2026-12-20"
       }
     ],
     "🔮 On the Horizon": [
@@ -117,7 +117,7 @@
         "tag": "AI",
         "source": "Google Research Blog",
         "trust": "🟢 Official",
-        "date": "2026-12-19"
+        "date": "2026-12-20"
       },
       {
         "title": "Mathematical proof discovery with Gemini",
@@ -128,7 +128,7 @@
         "tag": "AI",
         "source": "Google Research Blog",
         "trust": "🟢 Official",
-        "date": "2026-12-19"
+        "date": "2026-12-20"
       }
     ]
   },
