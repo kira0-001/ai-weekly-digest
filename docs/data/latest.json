@@ -1,10 +1,10 @@
 {
   "_meta": {
     "schema_version": "2.0",
-    "generated_at": "2026-12-20T05:29:14.608282+00:00"
+    "generated_at": "2026-12-21T06:01:05.314734+00:00"
   },
-  "date": "2026-12-20",
-  "date_display": "Sunday, 20 December 2026 (10:58 AM IST)",
+  "date": "2026-12-21",
+  "date_display": "Monday, 21 December 2026 (11:30 AM IST)",
   "executive_summary": [
     "Top AI labs and open-source ecosystems shipped new models and tools over the last 48 hours.",
     "Research advancements in multimodal architectures and latency optimization continue to accelerate.",
@@ -13,52 +13,29 @@
   "sections": {
     "🚀 Big Launches": [
       {
-        "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-        "link": "https://openai.com/index/human-oversight-of-ai-research",
-        "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-        "why_it_matters": "Key development from OpenAI Blog.",
+        "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+        "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+        "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+        "why_it_matters": "Key development from TechCrunch AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
-        "source": "OpenAI Blog",
-        "trust": "🟢 Official",
-        "date": "2026-12-20"
+        "source": "TechCrunch AI",
+        "trust": "🟡 News",
+        "date": "2026-12-21"
       },
       {
-        "title": "How we built Intelligent UI in ChatGPT",
-        "link": "https://openai.com/index/how-we-built-intelligent-ui",
-        "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-        "why_it_matters": "Key development from OpenAI Blog.",
+        "title": "‘Dune’ director says ‘there’s no AI in the film’",
+        "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+        "summary": "\"If it replaces human creativity, then there's a problem.\"",
+        "why_it_matters": "Key development from TechCrunch AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
-        "source": "OpenAI Blog",
-        "trust": "🟢 Official",
-        "date": "2026-12-20"
+        "source": "TechCrunch AI",
+        "trust": "🟡 News",
+        "date": "2026-12-21"
       }
     ],
-    "🛠️ Builder's Toolbox": [
-      {
-        "title": "Adding custom CodeQL queries to Code Scanning",
-        "link": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
-        "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
-        "why_it_matters": "Key development from GitHub AI & ML Blog.",
-        "takeaway": "Architecture & industry alignment.",
-        "tag": "AI",
-        "source": "GitHub AI & ML Blog",
-        "trust": "🟢 Official",
-        "date": "2026-12-20"
-      },
-      {
-        "title": "GitHub Copilot models deprecated on December 18, 2026",
-        "link": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
-        "summary": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). The post GitHub Copilot models deprecated on December 18, 2026 appeared first on The GitHub Blog .",
-        "why_it_matters": "Key development from GitHub Changelog.",
-        "takeaway": "Architecture & industry alignment.",
-        "tag": "AI",
-        "source": "GitHub Changelog",
-        "trust": "🟢 Official",
-        "date": "2026-12-20"
-      }
-    ],
+    "🛠️ Builder's Toolbox": [],
     "🎯 Interview Edge": [
       {
         "title": "Wan-AI/Wan2.1-T2V-1.3B",
@@ -69,7 +46,7 @@
         "tag": "AI",
         "source": "HF Trending Models",
         "trust": "🟡 News",
-        "date": "2026-12-20"
+        "date": "2026-12-21"
       },
       {
         "title": "microsoft/Phi-4-mini-instruct",
@@ -80,62 +57,39 @@
         "tag": "AI",
         "source": "HF Trending Models",
         "trust": "🟡 News",
-        "date": "2026-12-20"
+        "date": "2026-12-21"
       }
     ],
     "⚖️ Responsible AI": [
       {
-        "title": "Cancel Claude and Keep AI Research Open",
-        "link": "https://dumpclaude.com/",
-        "summary": "Article URL: https://dumpclaude.com/ Comments URL: https://news.ycombinator.com/item?id=50970379 Points: 245 # Comments: 58",
+        "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+        "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+        "summary": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 161 # Comments: 77",
         "why_it_matters": "Key development from Hacker News AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
         "source": "Hacker News AI",
         "trust": "🟡 Community",
-        "date": "2026-12-20"
+        "date": "2026-12-21"
       },
       {
-        "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
-        "link": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
-        "summary": "Article URL: https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/ Comments URL: https://news.ycombinator.com/item?id=50969502 Points: 61 # Comments: 20",
+        "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+        "link": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+        "summary": "Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/ Comments URL: https://news.ycombinator.com/item?id=50984133 Points: 136 # Comments: 78",
         "why_it_matters": "Key development from Hacker News AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
         "source": "Hacker News AI",
         "trust": "🟡 Community",
-        "date": "2026-12-20"
+        "date": "2026-12-21"
       }
     ],
-    "🔮 On the Horizon": [
-      {
-        "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
-        "link": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
-        "summary": "Machine Intelligence",
-        "why_it_matters": "Key development from Google Research Blog.",
-        "takeaway": "Architecture & industry alignment.",
-        "tag": "AI",
-        "source": "Google Research Blog",
-        "trust": "🟢 Official",
-        "date": "2026-12-20"
-      },
-      {
-        "title": "Mathematical proof discovery with Gemini",
-        "link": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
-        "summary": "Algorithms & Theory",
-        "why_it_matters": "Key development from Google Research Blog.",
-        "takeaway": "Architecture & industry alignment.",
-        "tag": "AI",
-        "source": "Google Research Blog",
-        "trust": "🟢 Official",
-        "date": "2026-12-20"
-      }
-    ]
+    "🔮 On the Horizon": []
   },
   "tool_of_day": {
-    "title": "Adding custom CodeQL queries to Code Scanning",
-    "link": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
-    "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
+    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+    "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+    "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
     "pricing": "100% Free / Open Source",
     "use_case": "Developer productivity & AI prototyping"
   },
