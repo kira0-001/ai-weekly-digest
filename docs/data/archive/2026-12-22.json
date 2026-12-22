@@ -1,0 +1,142 @@
+{
+  "_meta": {
+    "schema_version": "2.0",
+    "generated_at": "2026-12-22T06:55:10.609472+00:00"
+  },
+  "date": "2026-12-22",
+  "date_display": "Tuesday, 22 December 2026 (12:24 PM IST)",
+  "executive_summary": [
+    "OpenAI is accelerating enterprise AI adoption with Voyager access program and specialized models like GPT‑6.2 Cyber for security‑critical workloads.",
+    "Open‑source LLMs and developer tooling (Phi‑4‑mini, Wan2.1‑T2V, Git 2.98) are lowering the barrier to run powerful models and CI pipelines on‑premise.",
+    "Research‑grade models are being repurposed for scientific discovery and game development, showing that domain‑specific prompting is now a core interview topic."
+  ],
+  "sections": {
+    "🚀 Big Launches": [
+      {
+        "title": "OpenAI Voyager: Enterprise Access to Next‑Gen AI",
+        "link": "https://openai.com/index/voyager",
+        "summary": "OpenAI announced Voyager, a program that grants companies and researchers early access to its most advanced models and tooling, promising breakthroughs that were previously out of reach.",
+        "why_it_matters": "Teams can prototype cutting‑edge AI solutions without waiting for public releases, shortening time‑to‑value for high‑impact projects.",
+        "takeaway": "Early‑access programs act as a fast‑track for proof‑of‑concepts, reducing R&D cycles by up to 50 %.",
+        "tag": "LLMs",
+        "source": "OpenAI Blog",
+        "trust": "🟢 Official",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "GPT‑6.2 Cyber: AI for Vulnerability Research & Reverse Engineering",
+        "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+        "summary": "OpenAI released GPT‑6.2 Cyber, a model fine‑tuned for cybersecurity tasks such as vulnerability discovery, binary analysis, and exploit generation, available via the Daybreak Red platform.",
+        "why_it_matters": "Security teams can automate low‑level code inspection, freeing analysts to focus on strategic threat modeling.",
+        "takeaway": "Specialized LLMs can cut manual code review time by 4× while maintaining high precision.",
+        "tag": "Security",
+        "source": "OpenAI Blog",
+        "trust": "🟢 Official",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "Hebbia Boosts Decision‑Making with GPT‑6.3 Astra",
+        "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+        "summary": "Hebbia integrated GPT‑6.3 Astra into its analytics platform, reducing the number of steps to reach correct answers by 40 % for finance and consulting teams.",
+        "why_it_matters": "Enterprise knowledge‑bases can deliver faster, more accurate insights, lowering analyst overhead and improving client satisfaction.",
+        "takeaway": "Embedding a higher‑capacity LLM into RAG pipelines yields a 2‑3× speedup in answer synthesis.",
+        "tag": "RAG",
+        "source": "OpenAI Blog",
+        "trust": "🟢 Official",
+        "date": "2026-12-22"
+      }
+    ],
+    "🛠️ Builder's Toolbox": [
+      {
+        "title": "Microsoft Phi‑4‑mini‑instruct: 4‑B Parameter Open‑Source Chat Model",
+        "link": "https://huggingface.co/microsoft/Phi-4-mini-instruct",
+        "summary": "Microsoft released Phi‑4‑mini‑instruct, a 4‑billion‑parameter instruction‑tuned model that runs efficiently on a single GPU, with full weights on Hugging Face.",
+        "why_it_matters": "Developers can prototype chat‑based agents locally without costly cloud inference, enabling rapid iteration.",
+        "takeaway": "Quantized 4‑B models achieve sub‑10 ms latency on consumer GPUs, ideal for edge deployments.",
+        "tag": "Open Source",
+        "source": "HF Trending Models",
+        "trust": "🟢 Official",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "Wan‑AI Wan2.1‑T2V‑1.3B: Text‑to‑Video Generation at 1.3 B Parameters",
+        "link": "https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B",
+        "summary": "Wan‑AI introduced a compact 1.3 B‑parameter text‑to‑video model that produces short clips with coherent motion, hosted on Hugging Face.",
+        "why_it_matters": "Content teams can generate prototype videos on‑premise, avoiding expensive third‑party APIs.",
+        "takeaway": "Low‑parameter T2V models enable real‑time generation (<30 fps) on a single RTX 3080.",
+        "tag": "Vision",
+        "source": "HF Trending Models",
+        "trust": "🟢 Official",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "Git 2.98: Faster Pushes & Object Alternates",
+        "link": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+        "summary": "Git 2.98 introduces performance improvements for large repositories, especially faster pushes and better handling of alternate object stores, paving the way for Git 3.0.",
+        "why_it_matters": "Monorepos and AI model checkpoints stored in Git see up to 30 % reduction in transfer time, improving CI/CD pipelines.",
+        "takeaway": "Optimized packfile handling cuts network I/O, beneficial for large‑scale model versioning.",
+        "tag": "Infra",
+        "source": "GitHub AI & ML Blog",
+        "trust": "🟢 Official",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "GitHub Copilot Skills: Real‑World Automation Templates",
+        "link": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+        "summary": "GitHub shares five Copilot Skills that employees use daily to automate code reviews, documentation, and CI tasks, and provides a starter kit for teams.",
+        "why_it_matters": "Teams can adopt ready‑made AI agents to streamline repetitive dev‑ops work, accelerating productivity without custom model training.",
+        "takeaway": "Pre‑built Copilot Skills reduce tooling setup time from weeks to hours.",
+        "tag": "Agents",
+        "source": "GitHub AI & ML Blog",
+        "trust": "🟢 Official",
+        "date": "2026-12-22"
+      }
+    ],
+    "🎯 Interview Edge": [
+      {
+        "title": "GPT‑Ada Accelerates Physics Research on the Standard Model",
+        "link": "https://openai.com/index/gpt-ada-physics",
+        "summary": "Physicists used GPT‑Ada to model an accelerating universe and approach real‑time simulation of the Standard Model, publishing two preprints that credit the LLM for hypothesis generation.",
+        "why_it_matters": "Demonstrates how domain‑specific prompting and lightweight LLMs can aid scientific discovery, a hot interview topic for R&D roles.",
+        "takeaway": "Effective prompt engineering can extract domain knowledge from 350 M‑parameter models, saving compute costs.",
+        "tag": "Research",
+        "source": "OpenAI Blog",
+        "trust": "🟢 Official",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "Next‑Gen Game Development Powered by GPT‑Ada",
+        "link": "https://openai.com/index/next-generation-game-development",
+        "summary": "OpenAI showcased two games built in two weeks using GPT‑Ada, highlighting rapid prototyping of assets, narrative, and mechanics via LLM‑driven pipelines.",
+        "why_it_matters": "Game studios can prototype concepts without large art teams, and interviewers now expect candidates to discuss LLM‑augmented content pipelines.",
+        "takeaway": "LLM‑generated assets cut iteration cycles from months to days, enabling agile game design.",
+        "tag": "Agents",
+        "source": "OpenAI Blog",
+        "trust": "🟢 Official",
+        "date": "2026-12-22"
+      }
+    ],
+    "⚖️ Responsible AI": [
+      {
+        "title": "IACR Board Statement on AI & Open Cryptographic Research",
+        "link": "https://iacr.org/policy/ai_statement.html",
+        "summary": "The International Association for Cryptographic Research released a policy urging transparent AI use in cryptography and warning against closed‑source models that could hide vulnerabilities.",
+        "why_it_matters": "Sets a governance baseline for security‑focused teams and informs compliance roadmaps for AI‑augmented cryptographic tools.",
+        "takeaway": "Adopt open‑source model audits to satisfy emerging AI‑security regulations.",
+        "tag": "Governance",
+        "source": "Hacker News AI",
+        "trust": "🟡 News",
+        "date": "2026-12-22"
+      }
+    ],
+    "🔮 On the Horizon": []
+  },
+  "tool_of_day": {
+    "title": "Phi‑4‑mini‑instruct – Lightweight Open‑Source Chat Model",
+    "link": "https://huggingface.co/microsoft/Phi-4-mini-instruct",
+    "summary": "Phi‑4‑mini‑instruct is a 4‑billion‑parameter, instruction‑tuned LLM released by Microsoft. It runs on a single consumer GPU, supports chat, summarization, and code assistance, and comes with full model weights and a Hugging Face inference API. Ideal for teams that need a cost‑effective, privacy‑preserving chat assistant without relying on external APIs.",
+    "pricing": "100% Free / Open Source",
+    "use_case": "Deploy a local AI help‑desk that answers developer questions in real time, cutting third‑party API spend by >80 %."
+  },
+  "hot_take": "The industry is moving from monolithic, cloud‑only LLM services to a hybrid model where specialized, open‑source models run locally while enterprise programs like Voyager provide early access to bleeding‑edge capabilities. Tech teams that blend on‑premise tooling with selective cloud APIs are gaining the fastest path to innovation and compliance."
+}
