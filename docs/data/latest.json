@@ -1,10 +1,10 @@
 {
   "_meta": {
     "schema_version": "2.0",
-    "generated_at": "2026-12-23T06:23:51.157569+00:00"
+    "generated_at": "2026-12-24T06:33:15.389276+00:00"
   },
-  "date": "2026-12-23",
-  "date_display": "Wednesday, 23 December 2026 (11:52 AM IST)",
+  "date": "2026-12-24",
+  "date_display": "Thursday, 24 December 2026 (12:02 PM IST)",
   "executive_summary": [
     "Top AI labs and open-source ecosystems shipped new models and tools over the last 48 hours.",
     "Research advancements in multimodal architectures and latency optimization continue to accelerate.",
@@ -13,26 +13,26 @@
   "sections": {
     "🚀 Big Launches": [
       {
-        "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-        "link": "https://openai.com/index/chatgpt-financial-services-updates",
-        "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+        "title": "Animating worlds",
+        "link": "https://openai.com/index/animating-worlds",
+        "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
         "why_it_matters": "Key development from OpenAI Blog.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
         "source": "OpenAI Blog",
         "trust": "🟢 Official",
-        "date": "2026-12-23"
+        "date": "2026-12-24"
       },
       {
-        "title": "An update on OpenAI’s approach to safety cases",
-        "link": "https://openai.com/index/openai-safety-cases-update",
-        "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+        "title": "A Sonnet for Another Machine",
+        "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+        "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
         "why_it_matters": "Key development from OpenAI Blog.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
         "source": "OpenAI Blog",
         "trust": "🟢 Official",
-        "date": "2026-12-23"
+        "date": "2026-12-24"
       }
     ],
     "🛠️ Builder's Toolbox": [
@@ -45,18 +45,18 @@
         "tag": "AI",
         "source": "GitHub AI & ML Blog",
         "trust": "🟢 Official",
-        "date": "2026-12-23"
+        "date": "2026-12-24"
       },
       {
-        "title": "Highlights from Git 2.98",
-        "link": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
-        "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .",
-        "why_it_matters": "Key development from GitHub AI & ML Blog.",
+        "title": "Secret scanning adds CrowdStrike and GoDaddy detectors",
+        "link": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/",
+        "summary": "This update expands secret scanning's detection coverage: The post Secret scanning adds CrowdStrike and GoDaddy detectors appeared first on The GitHub Blog .",
+        "why_it_matters": "Key development from GitHub Changelog.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
-        "source": "GitHub AI & ML Blog",
+        "source": "GitHub Changelog",
         "trust": "🟢 Official",
-        "date": "2026-12-23"
+        "date": "2026-12-24"
       }
     ],
     "🎯 Interview Edge": [
@@ -69,7 +69,7 @@
         "tag": "AI",
         "source": "HF Trending Models",
         "trust": "🟡 News",
-        "date": "2026-12-23"
+        "date": "2026-12-24"
       },
       {
         "title": "microsoft/Phi-4-mini-instruct",
@@ -80,34 +80,45 @@
         "tag": "AI",
         "source": "HF Trending Models",
         "trust": "🟡 News",
-        "date": "2026-12-23"
+        "date": "2026-12-24"
       }
     ],
     "⚖️ Responsible AI": [
       {
-        "title": "AI in science: 5 existential questions, answered",
-        "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-        "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…",
-        "why_it_matters": "Key development from MIT Tech Review AI.",
+        "title": "OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus",
+        "link": "https://www.marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release/",
+        "summary": "OpenAI released GPT-6.2 Cyber, a security model that finds exploits, patches binaries and tests its own fixes. It scores 82.7% on ExploitBench Plus, costs $40/$200 per million tokens and is limited to select Daybreak Red customers. The post OpenAI Releases GPT-6.2 Cyber: 82.7% on ExploitBench Plus appeared first on MarkTechPost .",
+        "why_it_matters": "Key development from MarkTechPost AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
-        "source": "MIT Tech Review AI",
+        "source": "MarkTechPost AI",
         "trust": "🟡 News",
-        "date": "2026-12-23"
+        "date": "2026-12-24"
       },
       {
-        "title": "Why biologists sense an AI reckoning ahead",
-        "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-        "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
+        "title": "See the data behind our investigation of deaths at the border",
+        "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+        "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of…",
         "why_it_matters": "Key development from MIT Tech Review AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
         "source": "MIT Tech Review AI",
         "trust": "🟡 News",
-        "date": "2026-12-23"
+        "date": "2026-12-24"
       }
     ],
     "🔮 On the Horizon": [
+      {
+        "title": "Transforming raw NMR spectra into precise molecular structures",
+        "link": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+        "summary": "General Science",
+        "why_it_matters": "Key development from Google Research Blog.",
+        "takeaway": "Architecture & industry alignment.",
+        "tag": "AI",
+        "source": "Google Research Blog",
+        "trust": "🟢 Official",
+        "date": "2026-12-24"
+      },
       {
         "title": "Embedding-free topic discovery in Google Shopping",
         "link": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
@@ -117,7 +128,7 @@
         "tag": "AI",
         "source": "Google Research Blog",
         "trust": "🟢 Official",
-        "date": "2026-12-23"
+        "date": "2026-12-24"
       }
     ]
   },
