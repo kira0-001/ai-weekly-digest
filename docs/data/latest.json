@@ -1,10 +1,10 @@
 {
   "_meta": {
     "schema_version": "2.0",
-    "generated_at": "2026-12-27T06:16:22.527761+00:00"
+    "generated_at": "2026-12-28T07:10:53.206003+00:00"
   },
-  "date": "2026-12-27",
-  "date_display": "Sunday, 27 December 2026 (11:45 AM IST)",
+  "date": "2026-12-28",
+  "date_display": "Monday, 28 December 2026 (12:40 PM IST)",
   "executive_summary": [
     "Top AI labs and open-source ecosystems shipped new models and tools over the last 48 hours.",
     "Research advancements in multimodal architectures and latency optimization continue to accelerate.",
@@ -13,26 +13,26 @@
   "sections": {
     "🚀 Big Launches": [
       {
-        "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-        "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-        "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-        "why_it_matters": "Key development from TechCrunch AI.",
+        "title": "Dedicated cryptanalysis safeguards for Gemini",
+        "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "summary": "Dedicated cryptanalysis safeguards for Gemini",
+        "why_it_matters": "Key development from DeepMind.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
-        "source": "TechCrunch AI",
-        "trust": "🟡 News",
-        "date": "2026-12-27"
+        "source": "DeepMind",
+        "trust": "🟢 Official",
+        "date": "2026-12-28"
       },
       {
-        "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-        "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-        "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+        "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+        "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+        "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
         "why_it_matters": "Key development from TechCrunch AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
         "source": "TechCrunch AI",
         "trust": "🟡 News",
-        "date": "2026-12-27"
+        "date": "2026-12-28"
       }
     ],
     "🛠️ Builder's Toolbox": [
@@ -45,7 +45,7 @@
         "tag": "AI",
         "source": "GitHub Changelog",
         "trust": "🟢 Official",
-        "date": "2026-12-27"
+        "date": "2026-12-28"
       }
     ],
     "🎯 Interview Edge": [
@@ -58,7 +58,7 @@
         "tag": "AI",
         "source": "HF Trending Models",
         "trust": "🟡 News",
-        "date": "2026-12-27"
+        "date": "2026-12-28"
       },
       {
         "title": "microsoft/Phi-4-mini-instruct",
@@ -69,31 +69,31 @@
         "tag": "AI",
         "source": "HF Trending Models",
         "trust": "🟡 News",
-        "date": "2026-12-27"
+        "date": "2026-12-28"
       }
     ],
     "⚖️ Responsible AI": [
       {
-        "title": "Ask HN: How Would AI Smell?",
-        "link": "https://news.ycombinator.com/item?id=51069669",
-        "summary": "If we're trying to achieve omnimodal ASI, how would it know what smells are in a room? Would a future model have an \"e-nose\" device? Are there any people who are working on this type of technology? Comments URL: https://news.ycombinator.com/item?id=51069669 Points: 53 # Comments: 53",
+        "title": "AI in 2050: Three obsessions and a utopia",
+        "link": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+        "summary": "Article URL: https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/ Comments URL: https://news.ycombinator.com/item?id=51079804 Points: 105 # Comments: 59",
         "why_it_matters": "Key development from Hacker News AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
         "source": "Hacker News AI",
         "trust": "🟡 Community",
-        "date": "2026-12-27"
+        "date": "2026-12-28"
       },
       {
-        "title": "US bill would require identity checks to download certain AI models",
-        "link": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-        "summary": "Article URL: https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models Comments URL: https://news.ycombinator.com/item?id=51068225 Points: 118 # Comments: 60",
+        "title": "US AI Compute to More Than Quintuple by 2028",
+        "link": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+        "summary": "Article URL: https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028 Comments URL: https://news.ycombinator.com/item?id=51078365 Points: 68 # Comments: 78",
         "why_it_matters": "Key development from Hacker News AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
         "source": "Hacker News AI",
         "trust": "🟡 Community",
-        "date": "2026-12-27"
+        "date": "2026-12-28"
       }
     ],
     "🔮 On the Horizon": []
