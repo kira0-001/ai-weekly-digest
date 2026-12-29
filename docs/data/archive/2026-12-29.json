@@ -1,0 +1,109 @@
+{
+  "_meta": {
+    "schema_version": "2.0",
+    "generated_at": "2026-12-29T07:32:06.294817+00:00"
+  },
+  "date": "2026-12-29",
+  "date_display": "Tuesday, 29 December 2026 (01:01 PM IST)",
+  "executive_summary": [
+    "Top AI labs and open-source ecosystems shipped new models and tools over the last 48 hours.",
+    "Research advancements in multimodal architectures and latency optimization continue to accelerate.",
+    "Developer platforms expanding free inference tiers and edge compute toolkits."
+  ],
+  "sections": {
+    "🚀 Big Launches": [
+      {
+        "title": "6 ways to stick to your 2027 resolutions with Search",
+        "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+        "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+        "why_it_matters": "Key development from Google AI Blog.",
+        "takeaway": "Architecture & industry alignment.",
+        "tag": "AI",
+        "source": "Google AI Blog",
+        "trust": "🟢 Official",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "Dedicated cryptanalysis safeguards for Gemini",
+        "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "summary": "Dedicated cryptanalysis safeguards for Gemini",
+        "why_it_matters": "Key development from DeepMind.",
+        "takeaway": "Architecture & industry alignment.",
+        "tag": "AI",
+        "source": "DeepMind",
+        "trust": "🟢 Official",
+        "date": "2026-12-29"
+      }
+    ],
+    "🛠️ Builder's Toolbox": [
+      {
+        "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+        "link": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+        "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on The GitHub Blog .",
+        "why_it_matters": "Key development from GitHub AI & ML Blog.",
+        "takeaway": "Architecture & industry alignment.",
+        "tag": "AI",
+        "source": "GitHub AI & ML Blog",
+        "trust": "🟢 Official",
+        "date": "2026-12-29"
+      }
+    ],
+    "🎯 Interview Edge": [
+      {
+        "title": "Wan-AI/Wan2.1-T2V-1.3B",
+        "link": "https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B",
+        "summary": "Wan-AI/Wan2.1-T2V-1.3B",
+        "why_it_matters": "Key development from HF Trending Models.",
+        "takeaway": "Architecture & industry alignment.",
+        "tag": "AI",
+        "source": "HF Trending Models",
+        "trust": "🟡 News",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "microsoft/Phi-4-mini-instruct",
+        "link": "https://huggingface.co/microsoft/Phi-4-mini-instruct",
+        "summary": "microsoft/Phi-4-mini-instruct",
+        "why_it_matters": "Key development from HF Trending Models.",
+        "takeaway": "Architecture & industry alignment.",
+        "tag": "AI",
+        "source": "HF Trending Models",
+        "trust": "🟡 News",
+        "date": "2026-12-29"
+      }
+    ],
+    "⚖️ Responsible AI": [
+      {
+        "title": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
+        "link": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
+        "summary": "Google DeepMind is rolling out Gemini cryptanalysis safeguards on Carbon and Neon to stop help with breaking widely used cryptography. Post-quantum migration, security reviews and textbook study stay allowed, but no refusal rate is published. The post Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon appeared first on MarkTechPost .",
+        "why_it_matters": "Key development from MarkTechPost AI.",
+        "takeaway": "Architecture & industry alignment.",
+        "tag": "AI",
+        "source": "MarkTechPost AI",
+        "trust": "🟡 News",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "What Is a Token Factory? How It Works, Costs and Limits",
+        "link": "https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/",
+        "summary": "A token factory is computing infrastructure that turns power and prompts into AI tokens at volume. The name covers data centers, hosted APIs and software for GPU operators. This guide explains how one works, what tokens cost to make and buy, and how to test a provider. The post What Is a Token Factory? How It Works, Costs and Limits…",
+        "why_it_matters": "Key development from MarkTechPost AI.",
+        "takeaway": "Architecture & industry alignment.",
+        "tag": "AI",
+        "source": "MarkTechPost AI",
+        "trust": "🟡 News",
+        "date": "2026-12-29"
+      }
+    ],
+    "🔮 On the Horizon": []
+  },
+  "tool_of_day": {
+    "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+    "link": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+    "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on The GitHub Blog .",
+    "pricing": "100% Free / Open Source",
+    "use_case": "Developer productivity & AI prototyping"
+  },
+  "hot_take": "Strong ecosystem velocity across both proprietary platforms and open-source models today."
+}
