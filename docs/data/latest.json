@@ -1,10 +1,10 @@
 {
   "_meta": {
     "schema_version": "2.0",
-    "generated_at": "2026-12-31T07:01:45.839522+00:00"
+    "generated_at": "2027-01-01T07:26:57.201178+00:00"
   },
-  "date": "2026-12-31",
-  "date_display": "Thursday, 31 December 2026 (12:31 PM IST)",
+  "date": "2027-01-01",
+  "date_display": "Friday, 01 January 2027 (12:56 PM IST)",
   "executive_summary": [
     "Top AI labs and open-source ecosystems shipped new models and tools over the last 48 hours.",
     "Research advancements in multimodal architectures and latency optimization continue to accelerate.",
@@ -13,26 +13,26 @@
   "sections": {
     "🚀 Big Launches": [
       {
-        "title": "60 of our biggest announcements in 2026",
-        "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-        "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
-        "why_it_matters": "Key development from Google AI Blog.",
+        "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+        "link": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+        "summary": "Amazon EBS Adaptive Volumes (gp3a and io2a) bill storage on the data you store, not the capacity you provision, so migrated volumes can keep their on-premises sizes without paying for empty space. AWS Transform recommends the right EBS volume type for each workload during a migration assessment and migrates it onto adaptive volumes.",
+        "why_it_matters": "Key development from AWS ML Blog.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
-        "source": "Google AI Blog",
+        "source": "AWS ML Blog",
         "trust": "🟢 Official",
-        "date": "2026-12-31"
+        "date": "2027-01-01"
       },
       {
-        "title": "The latest AI news we announced in December 2026",
-        "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-        "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
-        "why_it_matters": "Key development from Google AI Blog.",
+        "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+        "link": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+        "summary": "Amazon SageMaker AI inference recommendations now run on your Amazon SageMaker HyperPod clusters. A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a ranked, deployment-ready Kubernetes manifest for each one.",
+        "why_it_matters": "Key development from AWS ML Blog.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
-        "source": "Google AI Blog",
+        "source": "AWS ML Blog",
         "trust": "🟢 Official",
-        "date": "2026-12-31"
+        "date": "2027-01-01"
       }
     ],
     "🛠️ Builder's Toolbox": [
@@ -45,18 +45,7 @@
         "tag": "AI",
         "source": "GitHub AI & ML Blog",
         "trust": "🟢 Official",
-        "date": "2026-12-31"
-      },
-      {
-        "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-        "link": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
-        "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog .",
-        "why_it_matters": "Key development from GitHub AI & ML Blog.",
-        "takeaway": "Architecture & industry alignment.",
-        "tag": "AI",
-        "source": "GitHub AI & ML Blog",
-        "trust": "🟢 Official",
-        "date": "2026-12-31"
+        "date": "2027-01-01"
       }
     ],
     "🎯 Interview Edge": [
@@ -69,7 +58,7 @@
         "tag": "AI",
         "source": "HF Trending Models",
         "trust": "🟡 News",
-        "date": "2026-12-31"
+        "date": "2027-01-01"
       },
       {
         "title": "microsoft/Phi-4-mini-instruct",
@@ -80,31 +69,31 @@
         "tag": "AI",
         "source": "HF Trending Models",
         "trust": "🟡 News",
-        "date": "2026-12-31"
+        "date": "2027-01-01"
       }
     ],
     "⚖️ Responsible AI": [
       {
-        "title": "The Most Important Question of the Post-AI Era",
-        "link": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
-        "summary": "Article URL: https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote Comments URL: https://news.ycombinator.com/item?id=51126021 Points: 59 # Comments: 66",
+        "title": "AI isn't out of control. Its CEOs are",
+        "link": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+        "summary": "Article URL: https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are Comments URL: https://news.ycombinator.com/item?id=51141318 Points: 156 # Comments: 39",
         "why_it_matters": "Key development from Hacker News AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
         "source": "Hacker News AI",
         "trust": "🟡 Community",
-        "date": "2026-12-31"
+        "date": "2027-01-01"
       },
       {
-        "title": "Nobody asked for this AI future",
-        "link": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
-        "summary": "Article URL: https://www.natesilver.net/p/nobody-asked-for-this-ai-future Comments URL: https://news.ycombinator.com/item?id=51123733 Points: 186 # Comments: 202",
+        "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+        "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+        "summary": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 181 # Comments: 128",
         "why_it_matters": "Key development from Hacker News AI.",
         "takeaway": "Architecture & industry alignment.",
         "tag": "AI",
         "source": "Hacker News AI",
         "trust": "🟡 Community",
-        "date": "2026-12-31"
+        "date": "2027-01-01"
       }
     ],
     "🔮 On the Horizon": []
